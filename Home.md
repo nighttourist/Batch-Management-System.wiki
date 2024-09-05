@@ -4,4 +4,3 @@ Welcome to the Batch-Management-System
 
 Team Member:
 
-![](images/img1.webp))
