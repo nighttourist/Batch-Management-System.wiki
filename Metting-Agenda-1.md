@@ -4,5 +4,5 @@
 - `Samia Alam`
 - `Sekul Hasan`
 - `Niaz Rahman`
--`Abdus Salam`
--`Toufiq Labib`
+- `Abdus Salam`
+- `Toufiq Labib`
