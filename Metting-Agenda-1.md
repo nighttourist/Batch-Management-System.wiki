@@ -19,4 +19,4 @@ General Items
 - Allocate some of the team members to check coding standards. They should come up with at-least 2 coding standards.
 - Allocate other team members to check documentation tool(s). They should come up with at-least 1/2 tools (with summary of the usage, advantages, and disadvantages) for source code level documentation.
 
-![meeting_agenda_1](images/meeting_agenda_1.png)
+![]( images/Meeting_Agenda-1.png)
