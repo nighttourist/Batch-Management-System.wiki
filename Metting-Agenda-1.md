@@ -1,1 +1,8 @@
-Welcome to the Batch-Management-System wiki!
+
+
+# Team Members
+- `Samia Alam`
+- `Sekul Hasan`
+- `Niaz Rahman`
+-`Abdus Salam`
+-`Toufiq Labib`
