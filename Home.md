@@ -1,1 +1,1 @@
-Welcome to the Batch-Management-System wiki!
+Welcome to the Batch-Management-System 
