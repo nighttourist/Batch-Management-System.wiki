@@ -1,4 +1,4 @@
- # Welcome to the Batch-Management-System
+ # Welcome to the Department-Management-System
 
 
 ![team_banner](https://github.com/user-attachments/assets/37b9c38c-b0c0-48db-b247-9364d088e4f3)
