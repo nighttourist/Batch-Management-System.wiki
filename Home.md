@@ -1,9 +1,7 @@
  # Welcome to the Department-Management-System
-
-![image](https://github.com/user-attachments/assets/7551b556-0a2b-4bc8-8dc4-5496bae374b1)
+![pixelcut-export](https://github.com/user-attachments/assets/4d4001a7-e53e-4e98-ad5f-b6451afff75a)
 # Team Name: Ju_Super_Six
 Batch 49, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
-
 # Team Members:
 - `Samia Alam`
 - `Sekul Hasan`
