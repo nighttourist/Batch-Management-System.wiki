@@ -7,17 +7,16 @@
 
 # Information Updates/Reminders
 
-- We are working on a collaborative project.
-- All team members should be proficient in using Git, GitHub Wikis, Trello, and Discord.
+-We are going  to work on a project
+-Everyone should have knowledge about documentation tools and coding strandard.
+-Make a document about tools
+
 
 # Decisions Needed
-- Documentation Tool: Determine which documentation tool will be used and the rationale behind the choice.
-- Coding Standard: Decide on the coding standard to be followed.
-General Items
+1) Decision about which documentation tool will be used and why ?Giving Reason.
+2) Decision about which Coding Standard should follow .
+3) Set third meeting topic architectural design
 
 # General Items
-- Documentation Tool Research: Samia, Sojib, and Sakul will explore various documentation tools and document their advantages and disadvantages
-- Coding Standard Research: Rakib, Niaz, and Labib will investigate different coding standards and note their pros and cons.
-
-# Next Meeting Topic:
-- Architectural Design
+1.samia,sojib,sakul will explore  documentation tools(take note of advantages and disadvantages ).
+2.Rakib, Niaz,labib will explore the Coding Standard(take note of advantages and disadvantages ).
