@@ -7,14 +7,17 @@
 
 # Information Updates/Reminders
 
-- We are going to work on a project.
-- Everyone should be able to use git, Github wikis, Trello, and Discord.
+- We are working on a collaborative project.
+- All team members should be proficient in using Git, GitHub Wikis, Trello, and Discord.
 
 # Decisions Needed
-- Decision about which documentation tool will use and why ?Giving Reason.
-- .Decision about which Coding Standard should follow .
+- Documentation Tool: Determine which documentation tool will be used and the rationale behind the choice.
+- Coding Standard: Decide on the coding standard to be followed.
 General Items
 
 # General Items
-- 'samia,sojib,sakul' will explore  documentation tools(take note advantages and disadvantages )..
-- 'Rakib, Niaz,labib' will explore  Coding Standard(take note advantages and disadvantages ).
+- Documentation Tool Research: Samia, Sojib, and Sakul will explore various documentation tools and document their advantages and disadvantages
+- Coding Standard Research: Rakib, Niaz, and Labib will investigate different coding standards and note their pros and cons.
+
+# Next Meeting Topic:
+- Architectural Design
