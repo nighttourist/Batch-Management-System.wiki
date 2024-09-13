@@ -21,3 +21,8 @@
 1.samia,sojib,sakul will explore  documentation tools(take note of advantages and disadvantages ).
 
 2.Rakib, Niaz,labib will explore the Coding Standard(take note of advantages and disadvantages ).
+
+***
+
+![agenda2](https://github.com/user-attachments/assets/11a4d3bc-25ba-4af4-af89-ae576ef23afc)
+
