@@ -4,7 +4,7 @@
 Batch 49, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
 # Team Members:
 - `Samia Alam`
-- `Sekul Hasan`
+- `Sakul Mia`
 - `Abdus Salam`
 - `Niaz Rahman`
 - `Rakibul Haq`
