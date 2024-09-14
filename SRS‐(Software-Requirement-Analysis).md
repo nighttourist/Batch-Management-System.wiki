@@ -9,14 +9,97 @@ September 2024
 The purpose of the Batch Management System project is to streamline batch-related operations and communication within the Department of Computer Science and Engineering at Jahangirnagar University. It aims to facilitate efficient management of student batches, including the distribution of notices, resource sharing, and communication between Class Representatives (CRs), faculty, and students. The system will ensure timely dissemination of important information, improving overall coordination and collaboration within the department. Additionally, it enhances user management and provides tools for department-specific resource sharing. The system is designed to be user-friendly and secure, addressing the department's operational needs.
 
 ## 1.2 Intended Audience
-#
+
+The SRS document is intended for the following audiences:
+
+- **Project Managers**  
+  Responsible for project planning, execution, and ensuring the deliverables meet the required quality and deadlines.
+
+- **System Architects and Developers**  
+  Involved in the system's design, implementation, and technical decisions.
+
+- **Testers and Quality Assurance (QA) Teams**  
+  Ensure the system meets the defined requirements and is free from defects.
+
+- **Stakeholders and Department Heads**  
+  Represent the interests of the organization and ensure alignment with business goals.
+
+- **End Users**  
+  Includes:
+  - **Students**: The primary users of the system.
+  - **Faculty**: Who may use the system for administrative or educational purposes.
+  - **Admins**: Responsible for managing the system.
+
+- **Maintenance and Support Teams**  
+  Handle the post-deployment support and system maintenance.
+
 
 
 ## 1.3 Intended Use
-#
-### 1.3.1 Administrators
+
+The SRS will be used for the following purposes:
+
+- **Project Managers:**  
+  To oversee the project’s scope, schedule, and resource allocation. They will use the SRS to plan and manage project timelines, allocate resources, and monitor progress against the requirements outlined in the document.
+
+- **System Architects and Developers:**  
+  To design and implement the system based on the detailed requirements specified in the SRS. They will refer to the SRS to guide system design and development, ensuring that all functionalities and constraints are met.
+
+- **Testers and Quality Assurance (QA) Teams:**  
+  To develop test cases and ensure the system meets quality standards. The SRS will be used to create and execute test plans, validating that the system performs according to the specified requirements.
+
+- **Stakeholders and Department Heads:**  
+  To verify that the system aligns with departmental goals and expectations. They will review and approve the requirements to ensure that the system supports the needs of the department and its users.
+
+- **End Users (Students, Faculty, Admins):**  
+  To understand how the system will meet their needs and expectations. They will interact with the system and provide feedback on its functionality and usability, ensuring it meets their requirements.
+
+- **Maintenance and Support Teams:**  
+  To provide ongoing support and system maintenance after deployment. The SRS will serve as a reference for maintaining and updating the system to ensure it continues to meet the defined requirements.
+
 #
 ## 1.4 Product Scope
+
+The Batch Management System will provide functionalities to manage batch-related operations and communication within the Department of Computer Science and Engineering at Jahangirnagar University. 
+
+#### Key Features Include:
+- **User Management:**  
+  Account creation, role assignment, and profile management.
+
+- **Batch Management:**  
+  Creation and updates of batch data, schedules, and communication.
+
+- **Notice System:**  
+  Ability for CRs and Admins to send and manage notices, with a centralized notice board.
+
+- **Sharing Resources:**  
+  Tools for sharing resources, books, notes, and reports.
+
+#### Exclusions:
+The system will not include financial management, advanced analytics beyond basic reporting, or integration with external systems unless specified in future phases.
+
+### 1.5 Risk Definition
+
+Potential risks associated with the Batch Management System include:
+
+- **Scope Creep:**  
+  This risk can result in project delays, increased costs, and deviation from the original objectives, as additional features or changes are introduced without proper evaluation and adjustments.
+
+- **Technical Challenges:**  
+  Technical challenges refer to potential difficulties arising from the technology used in the system. These challenges can include software development issues, integration problems with existing systems, or performance limitations. Such challenges might emerge from unforeseen bugs, compatibility issues, or limitations inherent in the technology stack.
+
+- **User Acceptance:**  
+  User acceptance risk pertains to the likelihood that end users may not embrace or effectively use the system. This risk can arise if the system fails to meet user needs, lacks essential features, or is not intuitive and user-friendly. Poor user adoption can undermine the system’s effectiveness and lead to a lack of engagement.
+
+- **Data Security and Privacy:**  
+  Data security and privacy risks involve the potential for unauthorized access, data breaches, or misuse of sensitive information. These risks can jeopardize the confidentiality, integrity, and availability of the data managed by the system, potentially leading to legal, financial, or reputational repercussions.
+
+- **Resource Availability:**  
+  Resource availability risk concerns the potential for insufficient resources—such as personnel, budget, or technology—to complete the project as planned. This risk can emerge from unexpected changes in team composition, budget constraints, or other factors affecting the availability of necessary resources.
+
+- **Timeline and Deadlines:**  
+  The risk associated with timelines and deadlines pertains to the potential failure to meet project deadlines. This risk can result from delays in development, unexpected issues, or changes in project scope. Such delays can impact the overall project schedule and timely delivery of the system.
+
 #
 # **Chapter 2: Overall Description**
 #
@@ -91,6 +174,84 @@ so that relevant users can access available opportunities and apply for them.
   - The user receives a generic error message (e.g., "An error occurred. Please try again later").
 The error is logged for further debugging.
 
+
+### 3.1.4 Edit User Profile Information
+
+**As a Registered User,**  
+I want to update my profile information (such as name, contact details, and password),  
+so that my account remains accurate and up to date.
+
+#### Successful Attempt:
+- The system verifies that the user is logged in and authorized to make changes to their own profile using the session.
+- The system validates the required inputs (such as name, contact details, email address, and password) for accuracy and format.
+- The updated profile details (name, email, contact number, etc.) are stored in the Users table.
+- A confirmation response is sent back to the user ("Profile updated successfully").
+- The system ensures that email and password fields, if updated, follow security standards (e.g., password strength, and email uniqueness).
+
+#### Final Outcome:
+- The user’s profile is updated, and the changes are reflected immediately in the user’s account.
+- Any critical information changes (email or password) trigger notifications to the user for security purposes ("Your email was updated").
+- The system maintains the integrity and accuracy of user data, and the updated information is available in future interactions (such as logging in or receiving notifications).
+
+#### Unsuccessful Attempt:
+- **If the user is not authenticated (not logged in):**  
+  The system prompts the user to log in ("Please log in to edit your profile").
+
+- **If required fields (name, email, password) are missing or invalid:**  
+  The system returns a validation error message ("Name, email, and password are required").
+
+- **The system ensures the email is unique and not already associated with another account.**
+
+- **The system validates the new password strength if the password is updated:**  
+  "Password must contain at least 8 characters, one uppercase letter, and one number."
+
+- **If the database operation (updating the profile) fails due to connectivity or internal error:**  
+  - The system logs the error for further investigation.
+  - The user receives a failure message ("Failed to update profile. Please try again later").
+  - No changes are applied to the profile.
+
+- **Any unexpected errors during the process are caught:**  
+  - The user receives a generic error message ("An error occurred. Please try again later").
+  - The error is logged for further debugging.
+
+
+
+
+
+### 3.1.11 Send Department Notice
+
+**As a Department Admin or Faculty,**  
+I want to send department-wide notices, such as events, meetings, and other important information,  
+so that all department members are informed in a timely manner.
+
+#### Successful Attempt:
+- The system verifies that the user is authorised (Department Admin/Faculty).
+- The system validates the required inputs (title, content, audience type, department identifier).
+- The notice details (title, content, audience type, department identifier, created_by, timestamp) are stored in the Notices table.
+- The system maps the department identifier to the relevant department members using the appropriate foreign key.
+- A confirmation response is sent back to the user ("Department notice sent successfully").
+- The notice is visible in the department notice board or department-specific section for all relevant members.
+
+#### Final Outcome:
+- The department members receive the notice and can view it in the department’s notice board.
+- The notice is accessible to the intended audience (faculty, staff, students) as per the audience type.
+- Department members are notified promptly, ensuring timely communication of critical information.
+
+#### Unsuccessful Attempt:
+- **If the user is not authorised (not a Department Admin/Faculty):**  
+  The system returns an error response ("You are not authorised to send department notices").
+  
+- **If required fields (title, content, audience type, department identifier) are missing or invalid:**  
+  The system returns a validation error message ("Notice title, content, audience type, and department identifier are required").
+  
+- **If the database operation (inserting the notice) fails due to connectivity or internal error:**  
+  - The system logs the error for further investigation.
+  - The user receives a failure message ("Failed to send the department notice. Please try again later").
+  - No notice is created or sent.
+
+- **Any unexpected errors during the process are caught:**  
+  - The user receives a generic error message ("An error occurred. Please try again later").
+  - The error is logged for further debugging.
 
 
 
