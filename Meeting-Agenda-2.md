@@ -8,19 +8,19 @@
 # Information Updates/Reminders
 
 -We are going  to work on a project
--Everyone should have knowledge about documentation tools and coding strandard.
+-Everyone should know documentation tools and coding standard.
 -Make a document about tools
 
 
 # Decisions Needed
-1) Decision about which documentation tool will be used and why ?Giving Reason.
-2) Decision about which Coding Standard should follow .
-3) Set third meeting topic architectural design
+1) Decision about which documentation tool will be used and why?Giving Reason.
+2) Decision about which Coding Standard should follow.
+3) Set the third meeting topic as architectural design
 
 # General Items
-1.samia,sojib,sakul will explore  documentation tools(take note of advantages and disadvantages ).
+1.samia,sojib,sakul will explore documentation tools(take note of advantages and disadvantages ).
 
 2.Rakib, Niaz,labib will explore the Coding Standard(take note of advantages and disadvantages ).
 
 ***
-![tuxpi com 1726390311](https://github.com/user-attachments/assets/b627ed70-e76b-4485-b194-0b2058990794)
+![tuxpi com 1726390311](https://github.com/user-attachments/assets/c59a03a2-9112-488e-8889-4c68efe68223)
