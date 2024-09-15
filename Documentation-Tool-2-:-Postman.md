@@ -16,15 +16,15 @@ Make sure you have created and organized your API requests in a Postman collecti
 Launch the Postman application.
 
 ### Create a New Collection:
-- _Click on the Collections tab on the left sidebar._
-- _Click the + New Collection button._
-- _Enter a name for your collection and click Create._
+- Click on the Collections tab on the left sidebar.
+- Click the + New Collection button.
+- Enter a name for your collection and click Create.
 
 ### Add Requests:
-- _Click on your new collection._
-- _Click + Add Request._
-- _Enter your request details (method, URL, headers, body, etc.)_
-- _ Save the request by clicking Save and specifying the collection to save it in._
+- Click on your new collection.
+- Click + Add Request.
+- Enter your request details (method, URL, headers, body, etc.)
+- Save the request by clicking Save and specifying the collection to save it in.
 
 ## Step 2: Add Descriptions and Documentation to Requests
 ### Add Descriptions to Requests:
@@ -34,9 +34,9 @@ Launch the Postman application.
 - Click Save.
 
 ### Document Parameters and Examples:
-- _In the request, you can also add details about parameters and request/response examples._
-- _Click on the Body or Params tab to add descriptions for individual parameters._
-- _Click the Examples tab to add different request/response examples._
+- In the request, you can also add details about parameters and request/response examples.
+- Click on the Body or Params tab to add descriptions for individual parameters.
+- Click the Examples tab to add different request/response examples.
 
 ## Step 3: Generate and Publish Documentation
 ### Generate Documentation:
