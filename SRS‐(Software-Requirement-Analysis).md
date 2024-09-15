@@ -217,12 +217,17 @@ as students being able to view course details and admins being responsible for m
   -  Scheduled maintenance will be planned during non-peak hours to minimize disruption for users. It is assumed that the institution will allocate resources for ongoing technical support.
 ### 2.4.7 System Customization
   -  It is assumed that the system will require minimal customization for the institution it is being deployed in. Any additional features or custom workflows will be addressed during the development phase, with minimal changes required after deployment.
+
 # Chapter 3: Requirements
 #
 ##  3.1 Functional Requirements
 #
 ###  3.1.1 Send Notices for Batch Updates
-
+###  3.1.10 Send Notices for Batch Updates
+###  3.1.10 Send Notices for Batch Updates
+###  3.1.10 Send Notices for Batch Updates
+###  3.1.10 Send Notices for Batch Updates
+###  3.1.10 Send Notices for Batch Updates
 As a Class Representative (CR) or Admin,
 I want to send notices about batch updates, such as exams, class leaves, and other important information
 so that the relevant batch members are informed about these updates promptly.
