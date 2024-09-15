@@ -230,7 +230,7 @@ as students being able to view course details and admins being responsible for m
 - **Confirmation message:** A message informing the user that the validation was successful and they can proceed with batch creation.
 
 ### Unsuccessful Attempt:
-- ** Error message:** A message indicating the reason for the validation failure, such as:
+- **Error message:** A message indicating the reason for the validation failure, such as:
 **Unauthorized user:** The user does not have the necessary permissions to create a new batch.
 **Invalid email address:** The provided email address is not valid or does not exist.
 System error: A technical error occurred during the validation process.
