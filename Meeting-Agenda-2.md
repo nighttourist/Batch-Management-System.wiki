@@ -23,6 +23,4 @@
 2.Rakib, Niaz,labib will explore the Coding Standard(take note of advantages and disadvantages ).
 
 ***
-
-![agenda2](https://github.com/user-attachments/assets/11a4d3bc-25ba-4af4-af89-ae576ef23afc)
-
+![tuxpi com 1726390311](https://github.com/user-attachments/assets/b627ed70-e76b-4485-b194-0b2058990794)
