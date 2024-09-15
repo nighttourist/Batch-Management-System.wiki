@@ -231,8 +231,8 @@ as students being able to view course details and admins being responsible for m
 
 ### Unsuccessful Attempt:
 - **Error message:** A message indicating the reason for the validation failure, such as:
-**Unauthorized user:** The user does not have the necessary permissions to create a new batch.
-**Invalid email address:** The provided email address is not valid or does not exist.
+- **Unauthorized user:** The user does not have the necessary permissions to create a new batch.
+- **Invalid email address:** The provided email address is not valid or does not exist.
 System error: A technical error occurred during the validation process.
 
 ### Final Outcome:
