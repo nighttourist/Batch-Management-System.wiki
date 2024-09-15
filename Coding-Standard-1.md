@@ -1,4 +1,5 @@
-####   Author -Md Niaz Rahaman
+##  Author 
+`Md Niaz Rahaman`
 # Node.js Coding Standards and Best Practices
 
 ## 1. General Coding Guidelines
