@@ -138,17 +138,85 @@ Potential risks associated with the Batch Management System include:
 * Error Handling: Logs errors and provides relevant error messages to users in case of issues during batch registration, course management, or other functionalities.
 * Data Storage: Manages storage of batch, course, semester, and notice details in the database.
 
-
-
-
-
-
-
-
-#
-### 2.2 System Requirements
-### Hardware Platform
-#
+## 2.2 System Requirements
+### 2.2.1 Hardware Platform
+- **Desktop :**
+ Intel Core i5 processor or equivalent, 8GB RAM, 256GB SSD or higher.
+- **Laptop :**
+Intel Core i3 processor or equivalent, 4GB RAM, 128GB SSD or higher.
+- **Mobile Devices :**
+IOS devices (iPhone 6S and above), Android devices (running Android 8.0 and above).
+### 2.2.2 Operating System and Versions
+- **Windows :**
+ Windows 10 (64-bit), Windows 11 (64-bit).
+- **MacOS :**
+macOS Catalina (10.15) and above.
+- **Linux :**
+Ubuntu 20.04 LTS and above, Fedora 33 and above.
+- **Mobile Devices:**
+ IOS 13 and above, Android 9.0 and above
+### 2.2.3 Software Components and Applications
+- **Google Chrome :**
+ (Latest Version)
+- **Mozilla Firefox :**
+(Latest Version)
+- **Microsoft Edge :**
+(Latest Version)
+- **Safari :**
+(Latest Version)
+### 2.2.4 Database Compatibility
+- **Relational Database :**
+ MySQL (version 8.0), PostgreSQL (version 13).
+- **noSQL Database :**
+MongoDB (version 4.4).
+### 2.2.5 Interoperability
+  - The system utilizes RESTful APIs and adheres to JSON data interchange standards, ensuring compatibility with third-party services and applications.
+### 2.2.6 Security Considerations
+- **Encryption :**
+ TLS encryption (SSL certificates).
+- **Compatibility :**
+Industry-standard firewalls and security software.
+## 2.3 Constraints
+### 2.3.1 Technical Constraints
+  -  Selection of appropriate frameworks and technologies for:
+      1. Secure payment processing
+      2. User authentication
+  -  Consideration of scalability as the user base grows and the system needs to handle increased demand.
+### 2.3.2 Time Constraints
+  -  Establishing development phases with clear milestones for feature implementation and testing.
+  -  Meeting the launch deadline based on market analysis and business objectives.
+### 2.3.3 Budget Constraints
+  -  Efficient allocation of resources for:
+     1. Software development
+     2. Hosting infrastructure
+     3. Potential marketing and promotional efforts
+### 2.3.4 Regulatory and Compliance Constraints
+  -  Ensuring compliance with data protection laws (e.g., GDPR, HIPAA) concerning user data and payment details.
+  -  Considering legal aspects of handling batch-related agreements, responsibilities, and liabilities.
+### 2.3.5 Resource Constraints
+  -  Availability of skilled development resources, including expertise in the necessary technologies and frameworks required for project execution.
+## 2.4 Assumption of the Project
+### 2.4.1 User Roles and Access Control
+  -  It is assumed that users (students, admins, and Class Representatives (CRs)) will have distinct roles and permissions defined through role-based access control. Each role will have specific privileges, such
+as students being able to view course details and admins being responsible for managing batches.
+  -  Only authorized users (e.g., Admins and CRs) are allowed to create, update, and delete sensitive information like batches or notices.
+### 2.4.2 Stable Internet Connection
+  -  The system is designed to function in an environment with a stable internet connection. It is assumed that users will access the system through web browsers or mobile devices with consistent internet availability.
+  -  Performance and response times are based on the assumption of good network conditions. If users experience poor internet connectivity, response times may be slower, which is outside the system’s control.
+### 2.4.3 Technical Infrastructure
+  -  It is assumed that the institution will provide sufficient hardware resources (servers, databases, backup systems) to support the smooth functioning of the system. The system will be hosted on reliable infrastructure with enough capacity to handle the expected load.
+  -  The system assumes that the server environment and database will be regularly maintained, with backups performed to prevent data loss in case of system failures.
+### 2.4.4 Data Accuracy and Entry
+  -   It is assumed that data input by admins and CRs, such as course details, batch information, and notices, will be accurate and complete. The system will perform basic validation checks, but the quality of data relies on the users entering it correctly.
+  -  Course and batch information will be regularly updated by the administrators to ensure the most current data is available to users.
+### 2.4.5 User Training and System Usability
+  -  It is assumed that all users (students, admins, and CRs) will have received sufficient training or guidance on how to use the system effectively.
+  -  The system will have a user-friendly interface, but users are expected to have basic computer literacy, such as navigating web pages and filling out forms.
+### 2.4.6 Regular System Maintenance
+  -  The system assumes that there will be routine maintenance (e.g., software updates, bug fixes, server checks) to ensure its continuous operation.
+  -  Scheduled maintenance will be planned during non-peak hours to minimize disruption for users. It is assumed that the institution will allocate resources for ongoing technical support.
+### 2.4.7 System Customization
+  -  It is assumed that the system will require minimal customization for the institution it is being deployed in. Any additional features or custom workflows will be addressed during the development phase, with minimal changes required after deployment.
 # Chapter 3: Requirements
 #
 ##  3.1 Functional Requirements
