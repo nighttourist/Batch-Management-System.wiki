@@ -1,4 +1,4 @@
-Department Management  System  
+### Department Management  System  
 
 |               Date                       |                TIME                     |              MEETING PLATFORM | 
 | ----- | :---: | :---- |
@@ -6,7 +6,7 @@ Department Management  System
 | MEETING CHAIR | Md. Niaz Rahaman |  |
 | NOTE TAKER | Samia Alam |  |
 
-**Decision needed:**
+### **Decision needed:**
 
 1. **Discussion on Architecture Pattern**  
    * Review and decide between MVC and MVT for the project.  
