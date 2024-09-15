@@ -105,7 +105,7 @@ Potential risks associated with the Batch Management System include:
 #
 ## 2.1 User Classes and Characteristics
 #
-### 2.2 System Requirements
+## 2.2 System Requirements
 **-** Hardware Platform
 #
 # Chapter 3: Requirements
