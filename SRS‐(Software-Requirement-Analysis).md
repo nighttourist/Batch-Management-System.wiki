@@ -104,6 +104,47 @@ Potential risks associated with the Batch Management System include:
 # **Chapter 2: Overall Description**
 #
 ## 2.1 User Classes and Characteristics
+### 2.1.1 User Class: Class Representative (CR)
+**Characteristics:**
+- Batch Management: Registers new batches, manages batch information, and ensures accuracy and completeness of batch details.
+- Course Management: Adds, updates, or deletes course information, ensuring that all course details are accurate and up-to-date.
+- Semester Management: Manages semester scheduling by adding, updating, or deleting semester details aligned with the academic calendar.
+- Notice Management: Sends notices for batch updates such as exams and class leaves to keep batch members informed
+- User Profile: Can edit their profile information to maintain current and accurate personal details.
+- Dashboard Access: Logs in to the registered batch and accesses a dashboard to manage batch activities and information.
+- Job and Internship Handling: Coordinates and manages job and internship opportunities for batch members.
+- Authorization: Must be authorized to perform these actions, with access controlled by role-based permissions.
+
+### 2.1.2 User Class: Batch Members
+**Characteristics:**
+- Login Access: Logs into their registered batch to access batch-specific information and updates.
+- Course Details: Views course details and semester schedules relevant to their batch.
+- Notices: Receives and interacts with notices sent by the CR or Admin regarding batch updates.
+- Profile Management: Can edit their own profile information to ensure accuracy.
+- Job and Internship: Engages with job and internship opportunities provided by the batch management system.
+
+### 2.1.3 User Class: System Authority
+**Characteristics:**
+- Batch Creation Permissions: Grants or verifies permissions for users to create new batches. Ensures that only authorized users (CRs and Admins) can initiate the batch creation process.
+- Device Login Permissions: Manages and verifies Permission Keys for users attempting to log in from new devices. Ensures secure and authorized access by validating these keys.
+- Validation and Token Generation: Handles automated processes for generating real-time tokens during batch registration and ensuring the security of these tokens.
+- Error Handling: Manages and logs errors related to unauthorized access attempts, validation failures, and system malfunctions.
+- Security Measures: Implements security protocols to protect the system from unauthorized access and ensure that only validated and authorized actions are permitted.
+- Audit and Monitoring: Monitors system activities related to batch creation and new device logins, maintaining logs for auditing and compliance purposes.
+
+### 2.1.4 User Class: System (Automated Processes)
+**Characteristics:**
+* Validation Processes: Handles automated validation of batch registration requests, email verifications, and token generation.
+* Error Handling: Logs errors and provides relevant error messages to users in case of issues during batch registration, course management, or other functionalities.
+* Data Storage: Manages storage of batch, course, semester, and notice details in the database.
+
+
+
+
+
+
+
+
 #
 ### 2.2 System Requirements
 ### Hardware Platform
