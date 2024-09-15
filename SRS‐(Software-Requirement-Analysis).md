@@ -222,77 +222,37 @@ as students being able to view course details and admins being responsible for m
 #
 ##  3.1 Functional Requirements
 #
-###  3.1.1 Send Notices for Batch Updates
-###  3.1.10 Send Notices for Batch Updates
-###  3.1.10 Send Notices for Batch Updates
-###  3.1.10 Send Notices for Batch Updates
-###  3.1.10 Send Notices for Batch Updates
-###  3.1.10 Send Notices for Batch Updates
-As a Class Representative (CR) or Admin,
-I want to send notices about batch updates, such as exams, class leaves, and other important information
-so that the relevant batch members are informed about these updates promptly.
+###  3.1.1 Register New Batch
+###  3.1.2 Validate A Batch for New Registration
+###  3.1.3 Manage Batch Information
+As an Admin,
+I want to create, update, or delete batch information, So that student groups are properly organized by
+academic year, course, and department, ensuring effective batch management.
+
  ### Successful  attempt:
-- The system verifies that the user is authorized (CR/Admin) using role-based access control (RBAC).
-- The system validates the required inputs (title, content, batch identifier).
-- The notice details (title, content, batch identifier, created_by, timestamp) are stored in the Notices table.
-- The system maps the batch identifier to the batch members using the relevant foreign key
-- A confirmation response is returned to the user (e.g., "Notice sent successfully").
-- The notice is visible for relevant batch members in the notice board or batch-specific section.
+ - The system verifies that the user is authorized (Admin) using role-based access control.
+ - The system validates the required inputs (Batch Name, Department, Academic Year, Start Date, End Date).
+ - The batch details (Batch Name, Department, Academic Year, Start Date, End Date) are stored in the Batches table.
+ - If creating a new batch, the system checks for duplicate entries (e.g., batch name already exists in the department for the academic year).
+ - Upon successful creation, update, or deletion, the batch list is updated, reflecting the change in the system.
+ - A confirmation response is sent back to the admin (Batch successfully created/updated/deleted).
 
 ### Final Outcome :
 
-- The notice is successfully sent and stored in the system.
-- Batch members (students) receive the notice either through an email, ensuring that they are informed about important updates (such as exams, class leaves, etc.).
-- The system confirms the successful posting of the notice to the Class Representative (CR) or Admin, ensuring that the batch update process is completed without errors.
-- All relevant users (students and faculty) are informed promptly, promoting clear communication within the batch.
+- The batch is successfully created, updated, or deleted in the system.
+- The batch information is visible and can be managed by other relevant system features (e.g., student assignment, course allocation).
+- The admin receives confirmation, ensuring smooth batch management without errors.
 
  ### Unsuccessful Attempt:
-- If the user is not authorized (not a CR/Admin):
-  - The system returns an error response (e.g., "You are not authorized to send notices").
-- If required fields (title, content, batch identifier) are missing or invalid:
-  - The system returns a validation error message (e.g., "Notice title, content, and batch identifier are required").
-- If the database operation (inserting the notice) fails due to connectivity or internal error:
-  -The system logs the error for further investigation.
-- The user receives a failure message (e.g., "Failed to send the notice. Please try again later").
-  -No notice is created or sent.
-- Any unexpected errors during the process are caught.
-  -The user receives a generic error message (e.g., "An error occurred. Please try again later").
-- The error is logged for further debugging.
-
- ###  3.1.2 Title: Handle Job and Internship Information
-
-As an Admin or Designated Staff,
-I want to post, view, and manage job and internship opportunities related to the department,
-so that relevant users can access available opportunities and apply for them.
-
- ### Successful Attempt:
-- The system verifies that the user is authorized (Admin or designated staff) using role-based access control (RBAC).
-- The system validates the required inputs (Job/Internship Title, Description, Application Deadline, Contact Information).
-- The job or internship details (title, description, deadline, contact information) are stored in the system.
-- A confirmation response is sent back to the user (e.g., "Job/Internship opportunity posted successfully").
-- The system updates the list of available job/internship opportunities, making it visible to all relevant users.
-
-### Final Outcome:
-- Users can view the posted job/internship opportunities in the job listings section.
-- Job or internship opportunities are displayed with all relevant details, and users can access them to apply.
-- The system ensures timely updates for the available opportunities, keeping the list current for department members.
-### Unsuccessful Attempt:
-- If the user is not authorized (not an Admin or designated staff):
-  - The system returns an error response (e.g., "You are not authorized to post job or internship opportunities").
-- If required fields (e.g., title, description, deadline, contact information) are missing or invalid:
-  - The system returns a validation error message (e.g., "Job/Internship title, description, deadline, and contact information are required").
-- If the database operation (inserting the job/internship details) fails due to connectivity or internal error:
-  - The system logs the error for further investigation.
-- The user receives a failure message (e.g., "Failed to post the job/internship opportunity. Please try again later").
-  -No job or internship is created or posted.
-- Any unexpected errors during the process are caught:
-  - The user receives a generic error message (e.g., "An error occurred. Please try again later").
-The error is logged for further debugging.
-
+- If the user is not authorized (not an Admin), the system returns an error response (You are not authorized to manage batches).
+- If required fields (Batch Name, Department, Academic Year, Start Date, End Date) are missing or invalid, the system returns a validation error message (All batch details are required).
+- If the batch name already exists for the department and academic year, the system returns a validation error (Batch name already exists for this department and academic year).
+- If the database operation fails (due to connectivity issues or internal errors), the system logs the error for further investigation. The user receives a failure message (Failed to manage the batch. Please try again later). No batch is created, updated, or deleted.
+- Any unexpected errors during the process are caught, and the user receives a generic error message (An error occurred. Please try again later). The error is logged for debugging purposes.
 
 ### 3.1.4 Edit User Profile Information
 
-**As a Registered User,**  
+As a Registered User,  
 I want to update my profile information (such as name, contact details, and password),  
 so that my account remains accurate and up to date.
 
@@ -329,13 +289,77 @@ so that my account remains accurate and up to date.
   - The user receives a generic error message ("An error occurred. Please try again later").
   - The error is logged for further debugging.
 
+###  3.1.5 Login A Registered Batch
+###  3.1.6 Add Semester
+###  3.1.7 Add Course
+###  3.1.8 View Course Details
+As a Student,
+I want to view course details, so that I can access important information like course description, credits, instructor details, and schedule, ensuring that I have all necessary information to plan my academic activities.
 
+ ### Successful  attempt:
+- **User Authorization :** 
+The system verifies that the user is authorized (Student) through role-based access control (RBAC).
+- **Course Search :** 
+The student searches for a course by entering a course code or selecting from the list of available courses.
+- **Data Retrieval :**
+The system retrieves the course details (Course Title, Course Description, Credits, Instructor Name, Schedule) from the database.
+- **Course Display :**
+The course details are displayed in a structured format, including all relevant information for the selected course.
+- **Additional Information :**
+The system checks if the course is available for the current academic term and highlights important information such as registration deadlines or prerequisites.
+- **Confirmation Response :**
+A confirmation response is sent back to the student (e.g., “Course details loaded successfully").
 
+### Final Outcome :
+- The course details are successfully retrieved and displayed to the student.
+- The student can view all necessary information regarding the course, helping in making academic deci- sions or planning schedules.
+- The interface is responsive and provides a seamless user experience.
+ ### Unsuccessful Attempt:
+- **Unauthorized User :**
+If the user is not authorized (not a student), the system returns an error response (e.g., “You are not authorized to view course details").
+- **Invalid Course Code :**
+If the student enters an invalid course code or no matching course is found, the system returns a validation error message (e.g., “Course not found. Please check the course code or try another course").
+- **Database Error :**
+If the database operation fails (e.g., due to connectivity issues or internal errors), the system logs the error for further investigation. The user receives a failure message (e.g., “Failed to load course details. Please try again later"). No course details are displayed.
+- **Unexpected Errors :**
+Any unexpected errors during the process are caught, and the user receives a generic error message (e.g., “An error occurred. Please try again later"). The error is logged for debugging purposes.
+###  3.1.9 Maintain Department Notice Board
 
+###  3.1.10 Send Notices for Batch Updates
+As a Class Representative (CR) or Admin,
+I want to send notices about batch updates, such as exams, class leaves, and other important information
+so that the relevant batch members are informed about these updates promptly.
+ ### Successful  attempt:
+- The system verifies that the user is authorized (CR/Admin) using role-based access control (RBAC).
+- The system validates the required inputs (title, content, batch identifier).
+- The notice details (title, content, batch identifier, created_by, timestamp) are stored in the Notices table.
+- The system maps the batch identifier to the batch members using the relevant foreign key
+- A confirmation response is returned to the user (e.g., "Notice sent successfully").
+- The notice is visible for relevant batch members in the notice board or batch-specific section.
+
+### Final Outcome :
+
+- The notice is successfully sent and stored in the system.
+- Batch members (students) receive the notice either through an email, ensuring that they are informed about important updates (such as exams, class leaves, etc.).
+- The system confirms the successful posting of the notice to the Class Representative (CR) or Admin, ensuring that the batch update process is completed without errors.
+- All relevant users (students and faculty) are informed promptly, promoting clear communication within the batch.
+
+ ### Unsuccessful Attempt:
+- If the user is not authorized (not a CR/Admin):
+  - The system returns an error response (e.g., "You are not authorized to send notices").
+- If required fields (title, content, batch identifier) are missing or invalid:
+  - The system returns a validation error message (e.g., "Notice title, content, and batch identifier are required").
+- If the database operation (inserting the notice) fails due to connectivity or internal error:
+  -The system logs the error for further investigation.
+- The user receives a failure message (e.g., "Failed to send the notice. Please try again later").
+  -No notice is created or sent.
+- Any unexpected errors during the process are caught.
+  -The user receives a generic error message (e.g., "An error occurred. Please try again later").
+- The error is logged for further debugging.
 
 ### 3.1.11 Send Department Notice
 
-**As a Department Admin or Faculty,**  
+As a Department Admin or Faculty, 
 I want to send department-wide notices, such as events, meetings, and other important information,  
 so that all department members are informed in a timely manner.
 
@@ -368,5 +392,33 @@ so that all department members are informed in a timely manner.
   - The user receives a generic error message ("An error occurred. Please try again later").
   - The error is logged for further debugging.
 
+ ###  3.1.12 Title: Handle Job and Internship Information
 
+As an Admin or Designated Staff,
+I want to post, view, and manage job and internship opportunities related to the department,
+so that relevant users can access available opportunities and apply for them.
+
+ ### Successful Attempt:
+- The system verifies that the user is authorized (Admin or designated staff) using role-based access control (RBAC).
+- The system validates the required inputs (Job/Internship Title, Description, Application Deadline, Contact Information).
+- The job or internship details (title, description, deadline, contact information) are stored in the system.
+- A confirmation response is sent back to the user (e.g., "Job/Internship opportunity posted successfully").
+- The system updates the list of available job/internship opportunities, making it visible to all relevant users.
+
+### Final Outcome:
+- Users can view the posted job/internship opportunities in the job listings section.
+- Job or internship opportunities are displayed with all relevant details, and users can access them to apply.
+- The system ensures timely updates for the available opportunities, keeping the list current for department members.
+### Unsuccessful Attempt:
+- If the user is not authorized (not an Admin or designated staff):
+  - The system returns an error response (e.g., "You are not authorized to post job or internship opportunities").
+- If required fields (e.g., title, description, deadline, contact information) are missing or invalid:
+  - The system returns a validation error message (e.g., "Job/Internship title, description, deadline, and contact information are required").
+- If the database operation (inserting the job/internship details) fails due to connectivity or internal error:
+  - The system logs the error for further investigation.
+- The user receives a failure message (e.g., "Failed to post the job/internship opportunity. Please try again later").
+  -No job or internship is created or posted.
+- Any unexpected errors during the process are caught:
+  - The user receives a generic error message (e.g., "An error occurred. Please try again later").
+The error is logged for further debugging.
 
