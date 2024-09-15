@@ -3,7 +3,7 @@
 
 `Sakul Mia`
 # Documentation Tools for Postmat Node.js
-## Search : documentation tools Agile for node js
+## Search : documentation tool postman for node js
 
 # Documentation : 
 
@@ -15,8 +15,6 @@ Code documentation refers to the comprehensive description of a codebase, includ
 - **Code Reviews**
 - **Onboarding [when new developer join the team]**
 - **Maintenance**
-
-Now Agile is not a documentation tool. It is a todo task management tool like trello.
 
 We can use postman to generate documentation for our apis. We also can use postman to check our api endpoints.
 
