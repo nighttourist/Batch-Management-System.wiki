@@ -314,7 +314,7 @@ so that my account remains accurate and up to date.
 - **Dashboard:** The user will be granted access to the batch dashboard, where they can manage their batch's activities and information.
 
 ### Unsuccessful Attempt:
-- ### Error message: The user will receive an error message indicating the reason for the unsuccessful login, such as:
+- **Error message:** The user will receive an error message indicating the reason for the unsuccessful login, such as:
 - **Invalid credentials:** The provided email address or password does not match the registered information.
 - **Missing Permission Key:** A Permission Key is required for login on a different device, and the user did not provide one.
 
