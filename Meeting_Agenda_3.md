@@ -18,3 +18,7 @@ Department Management  System
    * Evaluate integration testing tools (Selenium, Cypress, Postman) and determine the best fit.  
 5. **Final Decision**  
    * Make final decisions based on the chosen technology stack and project requirements.
+
+***
+
+![meetingAG3](https://github.com/nighttourist/Batch-Management-System/blob/c5c4315481b35bebd5a16bb027bcd34fae39c40d/meetingAG3.jpg)
