@@ -223,6 +223,39 @@ as students being able to view course details and admins being responsible for m
 ##  3.1 Functional Requirements
 #
 ###  3.1.1 Register New Batch
+As a Class Representative (CR),I want to create, read, update, or delete (CRUD) batch information,So that I can manage batch details accurately for smooth academic operations.
+
+### Successful Attempt:
+
+* The system verifies that the user is authorized (CR) using role-based access control (RBAC).
+
+* The system validates the required inputs (Batch Email,Batch Name, Batch Session ,Batch Profile Image,Batch Cover Image, Number of Students , Password).
+
+* The batch details  (Batch Email,Batch Name, Batch Session ,Batch Profile Image,Batch Cover Image, Number of Students , Password) are stored in the Batches table.
+
+* The system maps the batch to the relevant courses and faculty members using appropriate identifiers and foreign keys.
+
+* A confirmation response is sent back to the user (Batch added/updated/deleted successfully).
+
+* The batch is visible in the batch listing section, and relevant faculty, students, and administrators can view it.
+
+### Final Outcome:
+
+* The batch details are stored and visible to relevant users.
+
+* CRs, faculty, and administrators can view the updated batch listing.
+
+* Students and other users can access updated batch information, ensuring seamless academic operations.
+
+### Unsuccessful Attempt:
+
+* If the user is not authorized (not a CR), the system returns an error response (You are not authorized to manage batch information).
+
+* If required fields (Batch Email,Batch Name, Batch Session ,Batch Profile Image,Batch Cover Image, Number of Students , Password) are missing or invalid, the system returns a validation error message (All batch details are required).
+
+* If the database operation fails (due to connectivity issues or internal errors), the system logs the error for further investigation. The user receives a failure message ( Please try again later). No batch is created or updated.
+
+* Any unexpected errors during the process are caught, and the user receives a generic error message (An error occurred. Please try again later). The error is logged for debugging purposes.
 
 ###  3.1.2 Validate A Batch for New Registration
 As a first-time user, you need to validate your email address. After validation, you'll receive a real-time token. Use this token to register a new batch. This token ensures secure access and expires after a specified time to maintain security.
@@ -426,7 +459,38 @@ If the database operation fails (e.g., due to connectivity issues or internal er
 - **Unexpected Errors :**
 Any unexpected errors during the process are caught, and the user receives a generic error message (e.g., “An error occurred. Please try again later"). The error is logged for debugging purposes.
 ###  3.1.9 Maintain Department Notice Board
+ As a Class Representative (CR),I want to create, update, or delete department notices,
+So that important academic information and announcements are effectively communicated to students and faculty members.
 
+### Successful Attempt:
+
+* The system verifies that the user is authorized (CR) using role-based access control .
+
+* The system validates the required inputs (Notice Title, Notice Description, Date, Expiry Date, Audience Type - Students).
+
+* The notice details (Notice Title, Notice Description, Date, Expiry Date, Audience Type) are stored in the Notices table.
+
+* The system notifies the relevant faculty and students about the newly added notice via email or an in-app notification.
+
+* The notice is displayed on the department notice board, accessible through the system interface, and visible to the intended audience (students).
+
+* A confirmation response is sent back to the user (Notice posted successfully).
+
+### Final Outcome:
+
+* The notice is posted and visible to all intended users (students).
+
+* Relevant users receive timely updates and announcements, ensuring clear communication within the department.
+
+### Unsuccessful Attempt:
+
+* If the user is not authorized (not a CR), the system returns an error response (You are not authorized to manage department notices).
+
+* If required fields (Notice Title, Notice Description, Date, Expiry Date, Audience Type) are missing or invalid, the system returns a validation error message (All notice details are required).
+
+* If the database operation fails (due to connectivity issues or internal errors), the system logs the error for further investigation. The user receives a failure message (Failed to post the notice. Please try again later). No notice is created or updated.
+
+* Any unexpected errors during the process are caught, and the user receives a generic error message (An error occurred. Please try again later). The error is logged for debugging purposes.
 ###  3.1.10 Send Notices for Batch Updates
 As a Class Representative (CR) or Admin,
 I want to send notices about batch updates, such as exams, class leaves, and other important information
