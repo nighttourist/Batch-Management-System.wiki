@@ -223,7 +223,27 @@ as students being able to view course details and admins being responsible for m
 ##  3.1 Functional Requirements
 #
 ###  3.1.1 Register New Batch
+
 ###  3.1.2 Validate A Batch for New Registration
+### Successful Attempt:
+- **Real-time token:** A unique, time-limited token that grants the user access to create a new batch.
+- **Confirmation message:** A message informing the user that the validation was successful and they can proceed with batch creation.
+
+### Unsuccessful Attempt:
+- ** Error message:** A message indicating the reason for the validation failure, such as:
+**Unauthorized user:** The user does not have the necessary permissions to create a new batch.
+**Invalid email address:** The provided email address is not valid or does not exist.
+System error: A technical error occurred during the validation process.
+
+### Final Outcome:
+- A user can successfully request access to create a new batch by providing their email address.
+- The system validates the email address and determines if the user is authorized.
+- If the user is authorized, a real-time token is generated and provided to them.
+- If the user is not authorized or there is an error in the validation process, an appropriate error message is displayed.
+- The generated token is used to authenticate the user during the batch creation process.
+- The token expires after a specified time period to enhance security.
+
+
 ###  3.1.3 Manage Batch Information
 As an Admin,
 I want to create, update, or delete batch information, So that student groups are properly organized by
@@ -290,6 +310,24 @@ so that my account remains accurate and up to date.
   - The error is logged for further debugging.
 
 ###  3.1.5 Login A Registered Batch
+### Successful Attempt:
+- **Dashboard:** The user will be granted access to the batch dashboard, where they can manage their batch's activities and information.
+
+### Unsuccessful Attempt:
+- ### Error message: The user will receive an error message indicating the reason for the unsuccessful login, such as:
+- **Invalid credentials:** The provided email address or password does not match the registered information.
+- **Missing Permission Key:** A Permission Key is required for login on a different device, and the user did not provide one.
+
+### Final Outcome:
+- Users can log in with an email and password on the same device.
+- A Permission Key is required to log in on a different device.
+- Once logged in, users can access the dashboard to manage their batch.
+- The system must handle secure and authorized access to the login process, especially for new devices.
+- The system must verify the validity of the Permission Key before allowing login.
+- The system must prevent unauthorized access by implementing appropriate security measures.
+
+
+
 ###  3.1.6 Add Semester
 ###  3.1.7 Add Course
 ###  3.1.8 View Course Details
