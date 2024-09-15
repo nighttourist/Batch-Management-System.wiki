@@ -225,6 +225,8 @@ as students being able to view course details and admins being responsible for m
 ###  3.1.1 Register New Batch
 
 ###  3.1.2 Validate A Batch for New Registration
+As a first-time user, you need to validate your email address. After validation, you'll receive a real-time token. Use this token to register a new batch. This token ensures secure access and expires after a specified time to maintain security.
+
 ### Successful Attempt:
 - **Real-time token:** A unique, time-limited token that grants the user access to create a new batch.
 - **Confirmation message:** A message informing the user that the validation was successful and they can proceed with batch creation.
@@ -310,6 +312,8 @@ so that my account remains accurate and up to date.
   - The error is logged for further debugging.
 
 ###  3.1.5 Login A Registered Batch
+Users can log in with their email and password on their registered device to access the batch dashboard. For logging in on a new device, a Permission Key is required. The system ensures secure access by verifying credentials and Permission Keys, preventing unauthorized access through strict security measures.
+
 ### Successful Attempt:
 - **Dashboard:** The user will be granted access to the batch dashboard, where they can manage their batch's activities and information.
 
