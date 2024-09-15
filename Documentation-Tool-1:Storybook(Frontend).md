@@ -7,9 +7,9 @@
 Code Documentation refers to a comprehensive description of a codebase. It includes details about the purpose, functionality, and usage of various components within the code. This documentation typically comprises:
 
 - **Inline Comments:** Brief notes within the code explaining its functionality.
-** External Documents:** Separate documents detailing the code's architecture and usage.
-API Documentation: Information about API endpoints, including their purpose and usage.
-User Guides: Instructions for end-users on how to interact with the system.
+- **External Documents:** Separate documents detailing the code's architecture and usage.
+- **API Documentation:** Information about API endpoints, including their purpose and usage.
+**User Guides:** Instructions for end-users on how to interact with the system.
 Good documentation is crucial for understanding the code’s architecture and logic, facilitating easier maintenance and collaboration.
 
 Why We Use Documentation
