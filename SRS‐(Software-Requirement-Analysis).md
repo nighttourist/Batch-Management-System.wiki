@@ -333,13 +333,73 @@ Users can log in with their email and password on their registered device to acc
 
 
 ###  3.1.6 Add Semester
+ As a Class Representative (CR),
+I want to create, read, update, or delete (CRUD) semester details,
+So that semester scheduling is aligned with the academic calendar and ensures effective planning and organization.
+### Successful Attempt:
+* User Authorization: The system verifies that the user is authorized (CR) using role-based access control (RBAC).
+* Input Validation: The system validates the required inputs: (Semester No, Start Date , End Date ,PL Off Week, Tutorial Weeks, Final Semester Date)
+* Data Storage: The semester details (Semester No, Start Date, End Date, PL Off Week, Tutorial Weeks, Final Semester Date) are stored in the Semesters table.
+* Mapping Semesters to Users: The system maps the semester information to the relevant academic schedules and notifications using appropriate identifiers and foreign keys.
+* Confirmation Response: A confirmation response is sent back to the user (e.g., "Semester added/updated/deleted successfully").
+* Semester List Visibility: The semester is visible in the semester listing section, and relevant users can view the updated semester details.
+### Final Outcome:
+* The semester details are accurately stored and visible to the relevant users.
+* CRs and faculty members can view the updated semester listings.
+* Students and other users have access to the updated semester schedule, ensuring effective academic planning.
+
+### Unsuccessful Attempt:
+* Unauthorized User: If the user is not authorized (not a CR), the system returns an error response (e.g., "You are not authorized to manage semester information").
+
+* Missing or Invalid Inputs: If required fields (Semester No, Start Date, End Date, PL Off Week, Tutorial Weeks, Final Semester Date) are missing or invalid, the system returns a validation error message (e.g., "All semester details are required").
+
+* Database Error: If the database operation fails (e.g., due to connectivity issues or internal errors), the system logs the error for further investigation. The user receives a failure message (e.g., "Failed to add/update/delete the semester. Please try again later"). No semester is created or updated.
+
+* Unexpected Errors: Any unexpected errors during the process are caught, and the user receives a generic error message (e.g., "An error occurred. Please try again later"). The error is logged for debugging purposes.
 ###  3.1.7 Add Course
+As a Class Representative (CR),
+
+I want to create, read, update, or delete (CRUD) course information,
+
+So that all course details are accurate, ensuring effective academic planning and tutorial scheduling.
+
+### Successful Attempt:
+
+* User Authorization: The system verifies that the user is authorized (CR) using role-based access control (RBAC).
+
+* Input Validation: The system validates the required inputs (Course Code, Course Name, Course Hours ,Course Credit, Prerequisites, Course Teacher)
+
+* Data Storage: The course details (Course Code, Course Name, Course Hours, Course Credit, Prerequisites, Course Teacher) are stored in the Courses table.
+
+* Mapping Courses to Users: The system maps the courses to the relevant faculty and students using appropriate identifiers and foreign keys.
+
+* Confirmation Response: A confirmation response is sent back to the user (e.g., "Course added/updated/deleted successfully").
+
+* Course Visibility:  The course is visible in the course listing section, and relevant faculty and students can view it.
+
+### Final Outcome:
+
+* The course details are stored and visible to the relevant users.
+
+* CRs and faculty members can view the updated course listing.
+
+* Students and other users can access updated course information, ensuring seamless academic operations.
+
+### Unsuccessful Attempt:
+
+* Unauthorized User: If the user is not authorized (not a CR), the system returns an error response (e.g., "You are not authorized to manage course information").
+
+* Missing or Invalid Inputs: If required fields (Course Code, Course Name, Course Hours, Course Credit, Prerequisites, Course Teacher) are missing or invalid, the system returns a validation error message (e.g., "All course details are required").
+
+* Database Error: If the database operation fails (e.g., due to connectivity issues or internal errors), the system logs the error for further investigation. The user receives a failure message (e.g., "Failed to add/update/delete the course. Please try again later"). No course is created or updated.
+
+* Unexpected Errors: Any unexpected errors during the process are caught, and the user receives a generic error message (e.g., "An error occurred. Please try again later"). The error is logged for debugging purposes.
 ###  3.1.8 View Course Details
 As a Student,
 I want to view course details, so that I can access important information like course description, credits, instructor details, and schedule, ensuring that I have all necessary information to plan my academic activities.
 
  ### Successful  attempt:
-- **User Authorization :** 
+- **User Authorization :**
 The system verifies that the user is authorized (Student) through role-based access control (RBAC).
 - **Course Search :** 
 The student searches for a course by entering a course code or selecting from the list of available courses.
