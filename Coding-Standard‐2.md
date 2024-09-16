@@ -1,3 +1,6 @@
+# Author:
+`Rakibul Haq`
+
 ## 1.Coding Standards React.js (Frontend)
 
 ***
