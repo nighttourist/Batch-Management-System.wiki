@@ -27,21 +27,18 @@ Click [here](https://www.youtube.com/watch?v=FUKpWgRyPlU)
 First, let’s create the task component and its accompanying story file: `src/components/Task.jsx` and `src/components/Task.stories.jsx`.
 
 ### Before applying StoryBook
-<img src="https://github.com/user-attachments/assets/b565bbac-1f3e-49d6-a4f7-2104a246854b" alt="Storybook Example" width="600"/>
+
+![image](https://github.com/user-attachments/assets/be55a6e7-6346-4228-970f-51fe16518d8d)
 
 ### After Applying StoryBook
 Below we build out Task’s three test states in the story file: `src/components/Task.stories.jsx`
 
-
-<img src="https://github.com/user-attachments/assets/b565bbac-1f3e-49d6-a4f7-2104a246854b" alt="Storybook Example" width="600"/>
-
-<img src="https://github.com/user-attachments/assets/3f0676fb-c7d1-4b68-ac8d-9ca3a8ccd8c2" alt="Additional Image" width="600"/>
-
+![image](https://github.com/user-attachments/assets/c88355f0-4a2e-45d1-a1b6-a90498bcc926)
 ### Output
 
-[Click here to see the output](https://github.com/user-attachments/assets/bb826e7b-4910-4dee-8eeb-f6d5365d507a)
+https://github.com/user-attachments/assets/36c6e18d-21b1-4dd0-98f7-6738c4c2b2d3
 
-#
+
 _Why Storybook?_
 - Component Isolation: Storybook allows you to develop and test UI components in isolation, which helps you focus on individual components without the complexity of the entire application.
 
