@@ -1,0 +1,1 @@
+[SRS](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Department_Management_System_SRS%20(1).pdf)
