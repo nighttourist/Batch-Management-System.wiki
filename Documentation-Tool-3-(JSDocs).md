@@ -29,7 +29,7 @@ JSDoc works by reading special comment blocks in your JavaScript code and then c
 <img width="297" alt="js" src="https://github.com/user-attachments/assets/bf224140-20d9-4460-ad36-f1a8b71de69f">
 
 
-- **For see details:** [Click here](https://youtu.be/F9U3GZvjzlU?si=2JFPgzpWXWkHFfwV)
+- **See for details:** [Click here](https://youtu.be/F9U3GZvjzlU?si=2JFPgzpWXWkHFfwV)
 
 ### *2.3 JSDocs Tags*
 
