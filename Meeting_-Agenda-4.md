@@ -11,3 +11,5 @@
 * **Database Design:** Discuss table structure, relationships, scalability, and security.  
 * **User Interface Design:** Review wireframes, consistency with branding, and accessibility.  
 * **Flow Design:** Define user flows, align with backend processes, and ensure smooth navigation.
+***
+![Meeting Agenda 4](https://github.com/nighttourist/Batch-Management-System/blob/32a312dbbede4a86bbd1a928cab80c28300c0b7a/Meeting_Agenda(4)_page-0001.jpg)
