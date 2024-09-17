@@ -1,0 +1,13 @@
+
+
+|               Date                                       TIME                                   MEETING PLATFORM |  |  |
+| ----- | :---: | :---- |
+| 19 September | 10.00 AM |                    OFFLINE           201 NO ROOM |
+| MEETING CHAIR | Sekul Mia |  |
+| NOTE TAKER | Md. Toufik Hasan Labib |  |
+
+**Decision needed:**
+
+* **Database Design:** Discuss table structure, relationships, scalability, and security.  
+* **User Interface Design:** Review wireframes, consistency with branding, and accessibility.  
+* **Flow Design:** Define user flows, align with backend processes, and ensure smooth navigation.
