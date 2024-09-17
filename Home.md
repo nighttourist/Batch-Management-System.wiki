@@ -8,7 +8,7 @@ Batch 49, Department of Computer Science & Engineering, Jahangirnagar University
 - `Sakul Mia`
 - `Abdus Salam`
 - `Niaz Rahman`
-- `Rakibul Haque`
+- `Rakibul Haq`
 - `Taufiq Labib`
 
 
