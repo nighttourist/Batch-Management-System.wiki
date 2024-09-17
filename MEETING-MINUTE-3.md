@@ -17,12 +17,11 @@
 
 **Actions:**  
 ---
-
-* |Overview Database Design       |       Everyone            |                   20-09-2024  
-    
-* |User Interface Design           |            Everyone          |                     20-09-2024  
-    
-* |Flow Design                     |                 Everyone       |                        20-09-2024  
+| Task                      | Assigned To  | Due Date    |
+|---------------------------|--------------|-------------|
+| Overview Database Design   | Everyone     | 20-09-2024  |
+| User Interface Design      | Everyone     | 20-09-2024  |
+| Flow Design                | Everyone     | 20-09-2024  |
     
     
   
