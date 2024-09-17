@@ -524,3 +524,39 @@ so that relevant users can access available opportunities and apply for them.
   - The user receives a generic error message (e.g., "An error occurred. Please try again later").
 The error is logged for further debugging.
 
+## 3.2 Non-Functional Requirements (NFRs)
+
+### 3.2.1 Performance
+- The system shall load course details and batch information within 2 seconds for any user request.
+- The system should support up to 100 concurrent users without degradation in performance.
+
+### 3.2.2 Scalability
+- The system shall be scalable to handle an increasing number of students, courses, and batches as the institution grows.
+- The architecture should allow for easy expansion, such as adding more servers or upgrading storage.
+
+### 3.2.3 Usability
+- The user interface shall be intuitive and user-friendly for both students and admins, with minimal learning curve.
+- The system shall be compatible with major browsers (Chrome, Firefox, Safari, Edge) and provide a responsive design that works seamlessly on mobile devices and desktops.
+
+### 3.2.4 Security
+- The system shall ensure that only authenticated users (students and admins) have access to the system features.
+- Admin-level functionalities (e.g., managing batch information) shall be restricted to authorized personnel only.
+- All sensitive data (such as passwords) shall be encrypted in transit and at rest.
+
+### 3.2.5 Reliability
+- The system shall have an uptime of 99.9%, ensuring that it is available to users at all times, except during scheduled maintenance.
+- It should have automatic backup and recovery mechanisms to prevent data loss in case of failure.
+
+### 3.2.6 Maintainability
+- The system shall be designed with modularity to allow easy updates and bug fixes without affecting other parts of the system.
+- All system components should be documented to ensure smooth handover and maintenance by developers.
+
+### 3.2.7 Data Integrity
+- The system shall ensure that data consistency is maintained across the database, with validation rules preventing duplicate or conflicting entries.
+- Course and batch information shall be updated in real time to reflect the most current data.
+
+### 3.2.8 Availability
+- The system should be accessible 24/7 to allow students and administrators to access course and batch information at any time.
+- Any scheduled downtime for maintenance should be notified at least 24 hours in advance.
+
+
