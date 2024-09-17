@@ -1,5 +1,6 @@
  # Welcome to the Department-Management-System
-![pixelcut-export](https://github.com/user-attachments/assets/4d4001a7-e53e-4e98-ad5f-b6451afff75a)
+<img src = "https://github.com/user-attachments/assets/0d76ce7a-f3c0-42ce-be96-8f5a81827d4f" alt = "Home page" height = "400" width = "500"/>
+
 # Team Name: Ju_Super_Six
 Batch 49, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
 # Team Members:
