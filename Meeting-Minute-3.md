@@ -22,6 +22,6 @@
 | Overview Database Design   | Everyone     | 20-09-2024  |
 | User Interface Design      | Everyone     | 20-09-2024  |
 | Flow Design                | Everyone     | 20-09-2024  |
-    
-    ![meetingmn3](https://github.com/nighttourist/Batch-Management-System/blob/32383ca9d29fb28d86822f873336e78835100bd4/meetMin3.jpg)
+   *********** 
+![meetingmn3](https://github.com/nighttourist/Batch-Management-System/blob/32383ca9d29fb28d86822f873336e78835100bd4/meetMin3.jpg)
   
