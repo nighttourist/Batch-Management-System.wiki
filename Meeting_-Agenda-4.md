@@ -1,6 +1,6 @@
+# Department Management System
 
-
-|               Date                                       TIME                                   MEETING PLATFORM |  |  |
+|  Date |   TIME  |                                 MEETING PLATFORM |  
 | ----- | :---: | :---- |
 | 19 September | 10.00 AM |                    OFFLINE           201 NO ROOM |
 | MEETING CHAIR | Sekul Mia |  |
