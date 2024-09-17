@@ -15,15 +15,21 @@ JSDoc is a documentation generator for JavaScript that allows developers to crea
 -	Can generate HTML pages for easy viewing of documentation.
 
 ## *2 Installation and Usage*
-### *2.1 Installation*
-- Install Node.js if it's not already installed on your system. You can download it from [here](https://nodejs.org/).
-- Install JSDoc globally by running the following command in your terminal:
-  -  npm install -g jsdoc
-### *2.2 How Does It Works*
-JSDoc works by reading special comment blocks in your JavaScript code and then converting these comments into structured documentation.
-- **Basic Example**
+### 2.1 Installation:
+1. Install Node.js if it's not already installed on your system. You can download it from the [Node.js website](https://nodejs.org/).
+2. Install JSDoc globally by running the following command in your terminal:
+    ```bash
+    npm install -g jsdoc
+    ```
 
-Click here and see details: (https://youtu.be/F9U3GZvjzlU?si=2JFPgzpWXWkHFfwV)
+### 2.2 How JSDoc Works:
+JSDoc works by reading special comment blocks in your JavaScript code and then converting these comments into structured documentation.
+
+#### Basic Example:
+<img width="297" alt="js" src="https://github.com/user-attachments/assets/bf224140-20d9-4460-ad36-f1a8b71de69f">
+
+
+- **For see details:** [Click here](https://youtu.be/F9U3GZvjzlU?si=2JFPgzpWXWkHFfwV)
 
 ### *2.3 JSDocs Tags*
 
