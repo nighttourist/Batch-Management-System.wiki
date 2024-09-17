@@ -1,8 +1,5 @@
-
-
  # Welcome to the Department-Management-System
-<img src = "https://github.com/user-attachments/assets/4d1741b2-be27-4a7e-a1cf-fe1424ca24a0" alt = "Home Page" height = "400" width = "500"/>
-
+![pixelcut-export](https://github.com/user-attachments/assets/4d4001a7-e53e-4e98-ad5f-b6451afff75a)
 # Team Name: Ju_Super_Six
 Batch 49, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
 # Team Members:
@@ -12,5 +9,6 @@ Batch 49, Department of Computer Science & Engineering, Jahangirnagar University
 - `Niaz Rahman`
 - `Rakibul Haq`
 - `Taufiq Labib`
+
 
 
