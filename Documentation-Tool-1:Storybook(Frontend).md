@@ -1,5 +1,6 @@
 # Storybook Documentation
-
+## Author
+`Samia Alam`
 ## Introduction
 
 ### What is Storybook?
