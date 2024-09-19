@@ -13,14 +13,28 @@ For official documentation, visit:
 ## Installation
 
 1. **How to Install Storybook**  
-   You can follow the installation process from this [YouTube tutorial](https://www.youtube.com/watch?v=yRS4jkpdzaY).
+  ### For NPM
+ `npx storybook@latest init`
+  ### For PNPM
+ `pnpm dlx storybook@latest init`
+
+ ### For YARN
+`yarn dlx storybook@latest init`
+## After installation the folder like below(example):
+
+![image](https://github.com/user-attachments/assets/ec1f58ca-7047-497b-92bd-98aa485081cc)
+![image](https://github.com/user-attachments/assets/0ecb9ee6-653f-411f-a0df-5a0a9d8f7503)
+
+
+#
+   For basic information you can follow this [YouTube tutorial][(https://www.youtube.com/watch?v=yRS4jkpdzaY)](https://www.youtube.com/watch?v=BySFuXgG-ow&list=PLC3y8-rFHvwhC-j3x3t9la8-GQJGViDQk).
 
 2. **Creating Documentation with Storybook**  
-   Learn how to create and document components in Storybook via this [video tutorial](https://www.youtube.com/watch?v=FUKpWgRyPlU).
+   Check this  [video tutorial](https://www.youtube.com/watch?v=FUKpWgRyPlU).
 
 ## Example
 
-Let's walk through an example of how to create a component and its Storybook story.
+Let's walk through an example of creating a component and its Storybook story.
 
 ### Step 1: Create the Component
 
@@ -34,6 +48,11 @@ Create a `Task` component in `src/components/Task.jsx`:
 
 Create the Storybook file for the `Task` component in `src/components/Task.stories.jsx`:
 ![image](https://github.com/user-attachments/assets/b1cd629f-6ef2-49cd-b6f0-499f4498879e)
+
+## Output:
+
+
+https://github.com/user-attachments/assets/bbfbfdf6-4d40-4fd1-a0a7-b52882c5e168
 
 
 ## Advantages and Disadvantages of Storybook
