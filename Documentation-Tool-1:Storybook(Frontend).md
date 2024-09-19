@@ -26,11 +26,13 @@ For official documentation, visit:
 ![image](https://github.com/user-attachments/assets/0ecb9ee6-653f-411f-a0df-5a0a9d8f7503)
 
 
-#
-   For basic information you can follow this [YouTube tutorial][(https://www.youtube.com/watch?v=yRS4jkpdzaY)](https://www.youtube.com/watch?v=BySFuXgG-ow&list=PLC3y8-rFHvwhC-j3x3t9la8-GQJGViDQk).
+## Basic Information
 
-2. **Creating Documentation with Storybook**  
-   Check this  [video tutorial](https://www.youtube.com/watch?v=FUKpWgRyPlU).
+For a basic introduction to Storybook, you can follow this [YouTube tutorial](https://www.youtube.com/watch?v=BySFuXgG-ow&list=PLC3y8-rFHvwhC-j3x3t9la8-GQJGViDQk).
+
+## Creating Documentation with Storybook
+
+To learn how to create documentation using Storybook, check out this [video tutorial](https://www.youtube.com/watch?v=XfaVRPKXw0w).
 
 ## Example
 
