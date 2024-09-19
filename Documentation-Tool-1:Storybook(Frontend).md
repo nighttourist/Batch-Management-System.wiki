@@ -42,8 +42,7 @@ Let's walk through an example of creating a component and its Storybook story.
 
 Create a `Task` component in `src/components/Task.jsx`:
 
-![image](https://github.com/user-attachments/assets/62636604-10f6-4732-85ea-edc1dbd4062e)
-
+![image](https://github.com/user-attachments/assets/6a5d0ce9-5fc3-42f5-ab47-2954bed32dff)
 
 ### Step 2: Add Storybook
 
@@ -64,7 +63,7 @@ https://github.com/user-attachments/assets/bbfbfdf6-4d40-4fd1-a0a7-b52882c5e168
 ### Advantages
 
 - **Isolated Development**: Develop and test UI components in isolation without needing to run the entire application.
-- **Documentation**: Automatically generates a UI component library that serves as documentation.
+- **Documentation**: Automatically generates a UI component library for documentation.
 - **Collaboration**: Makes it easier for developers and designers to collaborate on UI design.
 - **Testing**: Helps in visual and interaction testing of components.
 - **Cross-browser Testing**: Facilitates checking components in different browsers with ease.
