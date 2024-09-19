@@ -40,21 +40,18 @@ Let's walk through an example of creating a component and its Storybook story.
 
 ### Step 1: Create the Component
 
-Create a `Task` component in `src/components/Task.jsx`:
+Create a `Logo` component in `src/components/Logo.jsx`:
 
 ![image](https://github.com/user-attachments/assets/6a5d0ce9-5fc3-42f5-ab47-2954bed32dff)
 
 ### Step 2: Add Storybook
 
 
-Create the Storybook file for the `Task` component in `src/components/Task.stories.jsx`:
-![image](https://github.com/user-attachments/assets/b1cd629f-6ef2-49cd-b6f0-499f4498879e)
-
+Create the Storybook file for the `LOgo` component in `src/components/Logo.stories.jsx`:
+![image](https://github.com/user-attachments/assets/51fd5b56-0f32-47eb-8222-bf3b307063e8)
 ## Output:
 
-
-https://github.com/user-attachments/assets/bbfbfdf6-4d40-4fd1-a0a7-b52882c5e168
-
+![image](https://github.com/user-attachments/assets/3ba9bf1a-5975-47b7-ab21-80b5a3a7648f)
 
 ## Advantages and Disadvantages of Storybook
 
