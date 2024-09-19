@@ -3,15 +3,63 @@
 
 # How to Generate API Documentation Using Postman
 
-## Prerequisites
+## What is post man...?
+Postman is a popular collaboration platform for API development that provides tools for building, testing, and documenting APIs. It offers a user-friendly interface to send HTTP requests to APIs, view responses, and organize API endpoints into collections.
+
+## Why we use postman ?
+
+**1. User-Friendly Interface**
+
+**2. Integrated Documentation**
+
+**3. Automated Testing**
+
+**3. Collaboration Features**
+
+**5. Environment Management**
+
+
+### If you don't know what is api ? 
+### visit this site : [api](https://aws.amazon.com/what-is/api/)
+
+## Prerequisites For API Documentation
 
 ### Postman Application:
-Ensure you have the Postman application installed on your machine. You can download it from Postman's website.
+
+**Ensure you have the Postman application installed on your machine. You can download it from Postman's website.**
+
 ###  **For Windows**
-## if not install download from here [download](https://www.postman.com/downloads/?utm_source=postman-home) and click this **Postman-win64-Setup** file then open the postman. Show like : 
-## Why we use postman ?
-## To test our apis and make apis **Documentation**.
-## If you don't know what is api visit this site : [api](https://aws.amazon.com/what-is/api/)
+**If not install download from here [download](https://www.postman.com/downloads/?utm_source=postman-home) and click this _**Postman-win64-Setup**_ file then open the postman.**
+
+**Show like :** 
+
+![openWindow](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/PostManDoc/openWindow.png)
+
+**Then you need to login the or signup in postman after login window show like :** 
+
+![afterLogin](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/PostManDoc/afterlogin.png)
+
+**Then click _new_ and _collection_**
+
+![newCollection](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/PostManDoc/newCollection.png)
+
+**Then you test your api**
+
+![apiEdit](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/PostManDoc/edit.png)
+
+**Then write down description which print as a documentation after generate a documentation._[Most important for documentation]_**
+
+### You must _send_ and _save_
+
+**preview like :**
+
+![viewDoc](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/PostManDoc/viewDoc.png)
+
+**Output of your documentation**
+
+![output](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/PostManDoc/Output.png)
+
+## Overall Description
 ### API Collection:
 Make sure you have created and organized your API requests in a Postman collection.
 
@@ -65,10 +113,4 @@ Launch the Postman application.
 
 ### Share Documentation:
 - Share the documentation URL with your team or include it in your projectΓÇÖs README file or internal documentation.
-
-
-
-
-
-
 
