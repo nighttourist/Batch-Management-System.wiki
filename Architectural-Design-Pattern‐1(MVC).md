@@ -6,7 +6,8 @@
 
 The MVC (Model-View-Controller) design pattern is a software architecture pattern that separates an application into three main components: **Model**, **View**, and **Controller**. This separation makes it easier to manage and maintain the codebase, promotes the reusability of components, and encourages a more modular approach to software development.
 
-![MVC Diagram](https://github.com/user-attachments/assets/c25b50e2-dedd-405f-b6a1-7540b5d23f27 "MVC Diagram" width="500")
+<img src="https://github.com/user-attachments/assets/c25b50e2-dedd-405f-b6a1-7540b5d23f27" alt="MVC Diagram" width="500" />
+
 
 ***
 
@@ -87,4 +88,21 @@ class Controller:
 
     def get_user_input(self):
         user_input = self.view.get_user_input()
-        # Process user input if needed ```
+        # Process user input if needed 
+```
+
+
+
+### When to Use the MVC Design Pattern
+
+1. **Building Web Applications**: When creating dynamic, interactive web applications.
+2. **Complex Applications**: For projects with intricate business logic and multiple user interactions.
+3. **Collaborative Development**: When multiple developers or teams are involved in the project.
+4. **Rapid Development**: When you need to iterate quickly and implement frequent updates.
+5. **Maintaining Clean Code**: To ensure a clear structure that enhances readability and maintainability.
+6. **Test-Driven Development**: If you plan to implement unit tests and need isolated components for testing.
+7. **Reusability Needs**: When you want to build components that can be reused across different parts of the application or in future projects.
+
+ ***
+![image](https://github.com/user-attachments/assets/ca6b49a2-9106-4716-8eba-be287d3e9b42)
+
