@@ -106,3 +106,5 @@ class Controller:
  ***
 ![image](https://github.com/user-attachments/assets/ca6b49a2-9106-4716-8eba-be287d3e9b42)
 
+### Reference
+1) https://www.ramotion.com/blog/mvc-architecture-in-web-application/
