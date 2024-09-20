@@ -7,7 +7,7 @@
 
 # Decisions
 * Coding Standard have been selected.
-* Documentation tools (frontend-storybook & backend-postman)  have been selected
+* Documentation tools for backend and frontend have been selected(JSdoc)
 * The next meeting agenda will be given by NR.
 
 ***
