@@ -6,9 +6,15 @@
 ***
 
 # Decisions
-* Coding Standard have been selected.
-* Documentation tools for backend and frontend have been selected(JSdoc)
-* The next meeting agenda will be given by NR.
+1)Coding Standards: Selected and agreed upon.(niaz Rahman's and Labib's )
+
+2)Documentation Tools:
+  - Backend: JSdoc
+  - Frontend: JSdoc
+
+(Chosen for compatibility with our JavaScript stack.)
+
+3)Next Meeting Agenda: To be provided by NR.
 
 ***
 
