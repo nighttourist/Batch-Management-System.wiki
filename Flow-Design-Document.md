@@ -12,6 +12,6 @@
 
 ![createBatch](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/interfaces/createBatch.png)
 
-## Database Shema
+## Database Schema
 
 ![dbSchema](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/dbSchema.png)
