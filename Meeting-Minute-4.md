@@ -14,5 +14,7 @@ The next meeting agenda will give `Sakul Mia`
 
 ### Actions:
 Design DFD as a team(pen and paper)
-Design DFD using tool 
+
+Design DFD using the tool 
+
 Deadline-24/09/24
