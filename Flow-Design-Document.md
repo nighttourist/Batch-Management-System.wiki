@@ -6,32 +6,32 @@
 - `Rakibul Haque`
 - `Toufiq Labib`
 
-#Project Interfaces:
+# Project Interfaces:
 
-Home page
+## Home page
  ***
 ![Home](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/interfaces/home.png)
 
- Semester Page
+ ## Semester Page
  ***
 
 ![semester](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/interfaces/semester.png)
 
-Course Page
+## Course Page
 ***
 ![Course](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/interfaces/course.png)
 
-Course Details Page
+## Course Details Page
 ***
 
 ![coursedetails](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/interfaces/courseDetails.png)
 
-Create Batch Page
+## Create Batch Page
 ***
 
 ![createBatch](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/interfaces/createBatch.png)
 
-Member Page
+## Member Page
 ***
 ![member](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/interfaces/member.png)
 
