@@ -1,11 +1,16 @@
 
 **Authors:**  
-- Samia Alam  
-- Abdus Salam  
-- Niaz Rahman  
-- Sakul Mia  
-- Rakibul Haque  
-- Toufiq Labib  
+- `Samia Alam`  
+- `Abdus Salam`  
+- `Niaz Rahman`  
+- `Sakul Mia`  
+- `Rakibul Haque`  
+- `Toufiq Labib`  
+***
+
+# Project Flow Screen and Flow
+
+![project_flow_BMS drawio (1)](https://github.com/user-attachments/assets/83a5d95d-4fb4-411b-9e0c-98f244e2f0aa)
 
 ****
 # Project Interfaces
@@ -27,7 +32,3 @@
 
 ## Member Page  
 <img src="https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/interfaces/member.png" alt="Member Page" width="700">
-
-***
-## Database Schema  
-![DBschema](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/dbSchema.png)
