@@ -6,9 +6,10 @@
 | MEETING CHAIR | Sekul Mia |  |
 | NOTE TAKER | Md. Toufik Hasan Labib |  |
 
-Information Updates/Reminders
-Update on Architectural Patterns from concerned members
-Everyone should have some primary knowledge of DS, User Interface Design, and Flow Diagram.
+### Information Updates/Reminders
+
+- Update on Architectural Patterns from concerned members
+- Everyone should have primary DS, User Interface Design, and Flow Diagrams knowledge.
 
 **Decision needed:**
 
