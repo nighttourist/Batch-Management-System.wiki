@@ -7,7 +7,7 @@
 | NOTE TAKER | Samia Alam |  |
 
 
-Information Updates/Reminders
+### Information Updates/Reminders
 
 - Everyone must have basic knowledge about architectural design pattern
 - Everyone will explore a design pattern and make a document on it.
