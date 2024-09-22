@@ -1,9 +1,10 @@
 # Author
-- `Sakul Mia`
 - `Md. Toufik Hasan Labib`
+- `Sakul Mia`
 
-## What is spa ?
-**SPA (Single-Page Application)** is a web application design pattern where a single HTML page is loaded initially, and then the dynamic content is updated without reloading the entire page. This is achieved by using JavaScript to manipulate the Document Object Model (DOM) and fetch data from the server as needed. 
+
+## What is a Single Page Application?
+**SPA (Single-page application)** is a web app implementation that loads only a single web document, and then updates the body content of that single document via JavaScript APIs such as Fetch when different content is to be shown.This therefore allows users to use websites without loading whole new pages from the server, which can result in performance gains and a more dynamic experience.
 
 For more [see..](https://developer.mozilla.org/en-US/docs/Glossary/SPA)
 
