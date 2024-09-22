@@ -2,7 +2,7 @@
 
 |  Date |   TIME  |                                 MEETING PLATFORM |  
 | ----- | :---: | :---- |
-| 19 September | 10.00 AM |                    OFFLINE           201 NO ROOM |
+| 19 September | 6.00 AM |                    OFFLINE           201 NO ROOM |
 | MEETING CHAIR | Sekul Mia |  |
 | NOTE TAKER | Md. Toufik Hasan Labib |  |
 
