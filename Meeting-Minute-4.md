@@ -7,4 +7,12 @@
 # Descisions:
 - Database Schema is designed
 - Flow diagrams are designed(flow from one page to another)
-- User interfaces are designed (webpages layout)
+- User interfaces are designed (web page layout)
+The next meeting agenda will give `Sakul Mia`
+- DFD design work assign to 4 members.
+
+
+### Actions:
+Design DFD as a team(pen and paper)
+Design DFD using tool 
+Deadline-24/09/24
