@@ -12,17 +12,38 @@ For more [see..](https://developer.mozilla.org/en-US/docs/Glossary/SPA)
 
 ![spa](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/SPA/spa.png)
 
+## Technologies and Frameworks for SPA:
+* React.js: A component-based library for building dynamic user interfaces with a virtual DOM.
+* Angular: A full-fledged TypeScript-based framework for building large-scale web applications.
+* Vue.js: A progressive framework for building user interfaces, known for its flexibility and ease of use.
+* Svelte: A compiler that turns UI components into highly efficient JavaScript with no virtual DOM.
+* Ember.js: A convention-over-configuration framework for building ambitious web applications.
+
+
 ### Key characteristics of SPAs:
 * **Single HTML page:** The entire application runs within a single HTML document.
 * **Dynamic content updates:** Content is updated without reloading the entire page, providing a more seamless user experience.
 * **JavaScript-driven:** JavaScript is heavily used to handle interactions, data fetching, and DOM manipulation.
 * **Server-side rendering (optional):** Some SPAs may use server-side rendering to improve initial load times and SEO.
 
+## Benefits of using single page application:
+* ### Speed
+  As the page resources are loaded only once throughout the application rather than loading it multiple times, the app works faster and gives a seamless user experience.
+* ### Offline accessibility
+  Even if the application loses internet connectivity, its local storage cashes data that can be used when the app goes offline.
+* ### Uses less bandwidth
+  SPAs consume less bandwidth than traditional apps as it loads web pages only once, that's the reason it works best even in the areas with poor internet connectivity.
+* ### No need to write an extra line of code
+  SPAs eliminate the need to write code for rendering pages on the server and simplify app development activity.
+* ### Easy debugging
+  SPA simplifies debugging applications with the Chrome tool. It facilitates investigating page elements and monitoring network operations.
+
+
 ## React as a SPA
 
-![react](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/SPA/react.jpg)
 
-### Why we use SPA
+![no](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/SPA_2/React.png)
+### Why use single page application (React)
 
 * **Component-Based Architecture:** React promotes a component-based approach, where the UI is broken down into reusable components. This makes code more modular, easier to manage, and promotes code reusability.
 * **Declarative Programming:** React uses a declarative paradigm, meaning you describe what you want the UI to look like, and React handles the rendering and updates. This simplifies development and reduces the likelihood of errors.
@@ -34,6 +55,15 @@ For more [see..](https://developer.mozilla.org/en-US/docs/Glossary/SPA)
 * **Flexibility:** React is flexible and can be used with different build tools, state management libraries, and other technologies, giving you a lot of freedom in your development process. 
 
 ### To learn react go to [here..](https://react.dev/learn)
+
+## Create React js App
+```
+npx create-react-app my-app
+cd my-app
+npm start
+
+```
+
 
 ## Example of SPA code
 
