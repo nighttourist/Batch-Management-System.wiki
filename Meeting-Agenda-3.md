@@ -6,6 +6,12 @@
 | MEETING CHAIR | Md. Niaz Rahaman |  |
 | NOTE TAKER | Samia Alam |  |
 
+
+Information Updates/Reminders
+
+- Everyone must have basic knowledge about architectural design pattern
+- Everyone will explore a design pattern and make a document on it.
+
 ### **Decision needed:**
 
 1. **Discussion on Architecture Pattern**  
