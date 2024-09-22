@@ -6,6 +6,10 @@
 | MEETING CHAIR | Sekul Mia |  |
 | NOTE TAKER | Md. Toufik Hasan Labib |  |
 
+Information Updates/Reminders
+Update on Architectural Patterns from concerned members
+Everyone should have some primary knowledge of DS, User Interface Design, and Flow Diagram.
+
 **Decision needed:**
 
 * **Database Design:** Discuss table structure, relationships, scalability, and security.  
