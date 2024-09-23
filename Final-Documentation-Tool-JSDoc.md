@@ -1,1 +1,0 @@
-https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/DMS_Final_documentation_tool_JSDoc.pdf
