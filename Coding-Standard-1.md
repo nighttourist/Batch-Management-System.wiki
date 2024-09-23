@@ -73,7 +73,123 @@ async function fetchData() {
 
 ## 7. Linting and Formatting
 - Use a linter like **ESLint** to automatically enforce coding standards.
+
+   
+### ESLint Setup Guide
+
+### - Install ESLint
+If we want to add ESLint to a running project we follow those given command
+
+```bash
+npm install eslint --save-dev
+```
+
+Or, if using Yarn:
+
+```bash
+yarn add eslint --dev
+```
+
+### - Initialize ESLint Configuration
+We can create a configuration file (`.eslintrc.json`) using the following command:
+
+```bash
+npx eslint --init
+```
+
+This command will ask you a series of questions to set up your configuration. For example, it will ask if you want to check syntax, find problems, and enforce code style. You can also choose a popular style guide like Airbnb, Standard, or Google.
+
+### - Create/Modify ESLint Configuration File
+We can manually create or edit the `.eslintrc.json` file to include specific rules. Here’s a basic example:
+
+```json
+{
+  "env": {
+    "browser": true,
+    "es2021": true,
+    "node": true
+  },
+  "extends": "eslint:recommended",
+  "parserOptions": {
+    "ecmaVersion": 12,
+    "sourceType": "module"
+  },
+  "rules": {
+    "indent": ["error", 2],
+    "quotes": ["error", "double"],
+    "semi": ["error", "always"]
+  }
+}
+```
+
+### - Run ESLint
+To lint your files, use the following command:
+
+```bash
+npx eslint yourfile.js
+```
+
+You can also lint all JavaScript files in your project:
+
+```bash
+npx eslint .
+```
+
+### - Integrate with IDE
+Many IDEs and code editors like VSCode have ESLint plugins/extensions. We can install these to get real-time linting feedback as you write code.
+
+### - Fix Errors Automatically
+ESLint can fix some errors automatically. To apply these fixes, use the `--fix` flag:
+
+```bash
+npx eslint . --fix
+```
+
+This will automatically correct fixable issues based on your configuration.
+
+### - Use ESLint with Prettier (Optional)
+If you want to use ESLint in conjunction with Prettier, a popular code formatting tool, you can add the necessary plugins and configurations. This will ensure ESLint handles code quality and Prettier handles code style.
+
+1. Install the Prettier and related plugins:
+
+   ```bash
+   npm install --save-dev prettier eslint-config-prettier eslint-plugin-prettier
+   ```
+
+2. Update your `.eslintrc.json`:
+
+   ```json
+   {
+     "extends": ["eslint:recommended", "plugin:prettier/recommended"],
+     "rules": {
+       "prettier/prettier": "error"
+     }
+   }
+   ```
+
+This setup ensures that Prettier rules are applied, and any code style issues are caught as ESLint errors.
+
+
 - Set up **Prettier** for code formatting to maintain consistent styles across the codebase.
+
+
+
+# Comparison of Popular JavaScript Style Guides
+
+| **Style Guide** | **Description** | **Installation Command** |
+|-----------------|-----------------|-------------------------|
+| **Airbnb**      | A comprehensive style guide that enforces a strict set of rules for writing clean and consistent JavaScript code. Recommended for projects prioritizing code consistency and readability. | `npx install-peerdeps --dev eslint-config-airbnb` |
+| **StandardJS**  | A minimalistic style guide with fewer configuration options and a no-nonsense approach. It aims to eliminate debates over stylistic decisions. Best for projects looking for simplicity and quick setup. | `npm install eslint-config-standard eslint-plugin-standard eslint-plugin-promise eslint-plugin-import eslint-plugin-node --save-dev` |
+| **Google**      | Emphasizes readability and consistency, commonly used in the Google ecosystem. Recommended for projects that follow Google’s coding standards or aim for strict guidelines. | `npm install eslint-config-google --save-dev` |
+
+## Choosing the Right Style Guide
+- **Airbnb:** Best for teams and projects that prioritize a well-defined and comprehensive set of rules.
+- **StandardJS:** Best for those who prefer simplicity and a zero-config approach.
+- **Google:** Best for projects aligned with Google’s development practices or looking for a strong emphasis on code clarity.
+
+You can customize these style guides further according to your project needs by overriding specific rules in your `.eslintrc.json` file.
+
+
 
 ## 8. Security Best Practices
 - Sanitize inputs to avoid **SQL Injection** and **XSS** attacks.
@@ -125,6 +241,6 @@ Organize code into logical folders for easy navigation and maintenance. Here's a
 ## References
 - [Perfomatix - Node.js Coding Standards and Best Practices](https://www.perfomatix.com/nodejs-coding-standards-and-best-practices/)
 - [Stack Overflow - Coding Style Guide for Node.js Apps](https://stackoverflow.com/questions/5495984/coding-style-guide-for-node-js-apps)
-
+* https://enlear.academy/5-best-javascript-style-guides-640485e7b630
 
 
