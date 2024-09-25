@@ -205,7 +205,6 @@ const dbPassword = process.env.DB_PASSWORD;
 
 ## 9. Testing
 - Write **unit tests** and **integration tests**.
-- Use testing libraries like **Mocha**, **Jest**, or **Chai**.
 - Ensure code coverage for critical parts of the app.
 
 ## 10. Use Strict Mode
