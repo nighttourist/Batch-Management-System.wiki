@@ -32,3 +32,12 @@
 
 ## Member Page  
 <img src="https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/interfaces/member.png" alt="Member Page" width="700">
+# Design Flow Diagram(DFD)
+
+## Level 1:
+
+
+
+![CamScanner 09-25-2024 10 39_page-0001](https://github.com/user-attachments/assets/97889584-d218-497e-849b-283ad92f5581)
+***
+![460216024_1715847765921686_3818035832009212198_n](https://github.com/user-attachments/assets/39591c48-f991-4459-8acb-617343b1e349)
