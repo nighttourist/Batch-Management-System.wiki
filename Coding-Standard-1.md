@@ -5,7 +5,7 @@
 ## 1. General Coding Guidelines
 - **Indentation:** Use 2 spaces per indentation level. Consistency is crucial.
 - **Semicolons:** Always use semicolons (;) to terminate statements.
-- **File Naming:** Use camelCase for filenames (e.g., `userController.js`).
+- **File Naming:** Use PascalCase for filenames (e.g., `userController.js`).
 - **Line Length:** Keep line length to 80–100 characters. Use line breaks for readability.
 - **Comments:**
   - Use single-line comments (`//`) for short explanations.
