@@ -15,7 +15,7 @@
 ### **Decision needed:**
 
 1. **Discussion on Architecture Pattern**  
-   * Review and decide between MVC and MVT for the project.  
+   * Review and decide between MVC,SPA and MVT for the project.  
 2. **Discussion on Design Principles**  
    * Identify the core design principles to follow during development.        
 3. **Final Decision**  
