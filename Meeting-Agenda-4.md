@@ -1,4 +1,3 @@
-# Department Management System
 
 |  Date |   TIME  |                                 MEETING PLATFORM |  
 | ----- | :---: | :---- |
@@ -22,4 +21,5 @@
 
 DFD design assigns with in some members.
 ***
-![Meeting Agenda 4](https://github.com/nighttourist/Batch-Management-System/blob/32a312dbbede4a86bbd1a928cab80c28300c0b7a/Meeting_Agenda(4)_page-0001.jpg)
+
+![nai](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Meeting%204%20Agenda/Meeting_Agenda(4.1).docx_page-0001.jpg)
