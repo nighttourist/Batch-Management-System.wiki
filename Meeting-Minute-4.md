@@ -21,4 +21,4 @@ The next meeting agenda will give `Sakul Mia`
 | Kiss Principle             | Niaz,Rakib  | 24-09-2024  |
    *********** 
 
-![notFound](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Meeting%204%20Minute/Copy%20of%20Meeting_Agenda_Minutes_page-0001.jpg)
+![nai](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Meeting%204%20Minute/Copy%20of%20Meeting_Agenda_Minutes%201.2).docx_page-0001.jpg)
