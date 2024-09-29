@@ -12,11 +12,13 @@ The next meeting agenda will give `Sakul Mia`
 - DFD design work assign to 4 members.
 
 
-### Actions:
-Design DFD as a team(pen and paper)
-
-Design DFD using the tool 
-
-Deadline-24/09/24
+**Actions:**  
+---
+| Task                     | Assigned To  | Due Date    |
+|---------------------------|--------------|-------------|
+| DRY Principle              | Samia,Sojib | 24-09-2024  |
+| Solid Principle            | Sekul,Labib | 24-09-2024  |
+| Kiss Principle             | Niaz,Rakib  | 24-09-2024  |
+   *********** 
 
 ![notFound](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Meeting%204%20Minute/Copy%20of%20Meeting_Agenda_Minutes_page-0001.jpg)
