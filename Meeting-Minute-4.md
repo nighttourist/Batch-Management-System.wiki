@@ -16,9 +16,9 @@ The next meeting agenda will give `Sakul Mia`
 ---
 | Task                     | Assigned To  | Due Date    |
 |---------------------------|--------------|-------------|
-| DRY Principle              | Samia,Sojib | 5-09-2024  |
-| Solid Principle            | Sekul,Labib | 5-09-2024  |
-| Kiss Principle             | Niaz,Rakib  | 5-09-2024  |
+| DRY Principle              | Samia,Sojib | 5-10-2024  |
+| Solid Principle            | Sekul,Labib | 5-10-2024  |
+| Kiss Principle             | Niaz,Rakib  | 5-10-2024  |
    *********** 
 
 ![nai](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Meeting%204%20Minute/Meeting%20Minute.jpg)
