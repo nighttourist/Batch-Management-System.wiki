@@ -2,7 +2,7 @@
 |  Date |   TIME  |                                 MEETING PLATFORM |  
 | ----- | :---: | :---- |
 | 15 October | 10:00 PM |                    Online           Zoom |
-| MEETING CHAIR | Absus Salam |  |
+| MEETING CHAIR | Abdus Salam |  |
 | NOTE TAKER | Sakul Mia |  |
 
 ### Information About
