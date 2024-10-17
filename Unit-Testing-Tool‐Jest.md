@@ -117,3 +117,36 @@ function add(a, b) {
 
 module.exports = add;
 ```
+```
+const add = require('./math');
+
+test('adds 1 + 2 to equal 3', () => {
+  expect(add(1, 2)).toBe(3);
+});
+```
+
+
+### Step 9: Run Tests
+Run your tests by typing the following command in your terminal:
+
+```bash
+npm test
+```
+
+### After that  we will see the output like below:
+
+![Screenshot 2024-10-15 132216](https://github.com/user-attachments/assets/fde66edd-ad7e-4701-911d-58c33a58d1a9)
+
+ ### 3.2 Advantages
+- **Easy Setup:** Jest requires minimal configuration, making it quick to integrate into projects, especially React applications.
+- **Snapshot Testing:** It allows developers to capture the rendered output of components, making it easy to track UI changes over time.
+- **Built-in Mocking:** Jest provides powerful mocking capabilities to isolate tests, helping to ensure that unit tests remain focused on specific functionality.
+- **Rich Reporting:** Jest offers detailed test reports, including coverage statistics, which help identify untested parts of the codebase.
+- **Active Community and Ecosystem:** As a popular framework, Jest has extensive documentation, community support, and a range of plugins that enhance its functionality.
+
+---
+
+### 3.3 Disadvantages
+- **Performance with Large Codebases:** In very large projects, Jest can become slower compared to some other testing frameworks due to its extensive feature set.
+- **Learning Curve for Advanced Features:** While basic usage is straightforward, mastering advanced features like custom matchers and configuration can be challenging for beginners.
+- **Compatibility Issues:** Some legacy code or specific configurations may not work seamlessly with Jest, requiring additional setup or workarounds.
