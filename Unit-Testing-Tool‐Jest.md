@@ -88,3 +88,32 @@ project/
     ├── math.js
     └── math.test.js
 ```
+
+### Step 5: Install Jest
+Install Jest as a development dependency using npm:
+
+```bash
+npm install --save-dev jest
+```
+
+### Step 7: Install Babel for Jest (Optional)
+To integrate Babel with Jest, you need to install the necessary Babel dependencies. Run the following commands:
+
+```bash
+npm install --save-dev babel-jest
+npm install @babel/preset-env --save-dev
+
+```
+
+### Step 8: Write JavaScript Files and Tests
+Create your main JavaScript file and a corresponding test file. For example, if you have a file `math.js` with an `add()` function, your `math.test.js` file would test this function:
+
+**`math.js`:**
+
+```javascript
+function add(a, b) {
+  return a + b;
+}
+
+module.exports = add;
+```
