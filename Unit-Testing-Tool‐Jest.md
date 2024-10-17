@@ -78,12 +78,13 @@ In your `package.json` file, add the following section to define the `"test"` sc
     "test": "jest"
   }
 }
-
+```
 ### Step 4: Create a `src` Folder
 Inside your project directory, create a folder called `src`. This will be the directory of your JavaScript and test files. For example:
 
-```plaintext
+```
 project/
 └── src/
     ├── math.js
-    └── math.test.js```
+    └── math.test.js
+```
