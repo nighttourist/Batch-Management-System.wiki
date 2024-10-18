@@ -18,7 +18,7 @@
 ---
 | Task                      | Assigned To  | Due Date    |
 |---------------------------|--------------|-------------|
-| TDD   | Everyone     | 20-09-2024  |
+| TDD   | Everyone     | 30-10-2024  |
 
    *********** 
 ![meetingmn5](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Minute5/minute5.png)
