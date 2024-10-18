@@ -21,5 +21,5 @@
 | TDD   | Everyone     | 20-09-2024  |
 
    *********** 
-![meetingmn3](https://github.com/nighttourist/Batch-Management-System/blob/32383ca9d29fb28d86822f873336e78835100bd4/meetMin3.jpg)
+![meetingmn5](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Minute5/minute5.png)
   
