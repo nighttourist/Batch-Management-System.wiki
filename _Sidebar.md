@@ -1,6 +1,7 @@
 ## SRS
 
-[![image](https://github.com/user-attachments/assets/5c32609f-5dc6-4743-8813-d93ca576268d)](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Department_Management_System_SRS%20(1).pdf)
+[![image](https://github.com/user-attachments/assets/06de86a1-8ae6-4fe6-a653-1cbf7bee74b1)](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Department_Management_System_SRS%20(1).pdf)
+
 
 
 
