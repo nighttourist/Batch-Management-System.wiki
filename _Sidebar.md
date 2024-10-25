@@ -1,6 +1,7 @@
-[SRS](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Department_Management_System_SRS%20(1).pdf)
+## SRS
 
-![image](https://github.com/user-attachments/assets/5c32609f-5dc6-4743-8813-d93ca576268d)
+[![image](https://github.com/user-attachments/assets/5c32609f-5dc6-4743-8813-d93ca576268d)](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Department_Management_System_SRS%20(1).pdf)
+
 
 
 [Final documentation tool](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/DMS_Final_documentation_tool_JSDoc.pdf)
