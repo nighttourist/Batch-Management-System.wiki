@@ -9,3 +9,17 @@
 `After 2 days` `20 minutes`
 
 ## Task Progress
+
+1) `SA`: 
+✅ Model for Notice.
+2) `SM`:
+✅Model for BatchValidation
+✅ View for BatchValidation
+✅ Controller for BatchValidation
+✅ API test done
+3) `AS`:
+✅Model for Batch
+
+4) `RH`:
+✅Model for Semester
+
