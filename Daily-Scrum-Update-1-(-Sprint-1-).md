@@ -11,7 +11,11 @@
 ## Task Progress
 
 1) `SA`: 
-✅ Model for Notice.
+✅ Model for Notice
+✅ View for Notice
+✅ Controller for Notice
+✅ API test done
+
 2) `SM`:
 ✅Model for BatchValidation
 ✅ View for BatchValidation
