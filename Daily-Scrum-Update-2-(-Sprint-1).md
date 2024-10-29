@@ -29,19 +29,12 @@
 ✅ View for Batch ✅ Controller for Batch ✅ API test done ✅  Documentation done ✅ Unit test  done
 
 4) `RH`:
-✅API test done
-✅ Unit test  done
-✅  Documentation done
-
+✅API test done✅ Unit test  done✅  Documentation done
 
 5) `NR`
 
-✅API test done
-✅ Unit test  done
-✅  Documentation done
+✅API test done✅ Unit test  done✅  Documentation done
 
 6) `TL`
-✅API test done
-✅ Unit test  done
-✅  Documentation done
+✅API test done✅ Unit test  done✅  Documentation done
 
