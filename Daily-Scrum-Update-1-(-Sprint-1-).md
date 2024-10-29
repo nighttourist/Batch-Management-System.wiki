@@ -27,3 +27,14 @@
 4) `RH`:
 ✅Model for Semester
 
+5) `NR`
+✅ Model for Member
+✅ View for Edit Member
+✅Controller for Edit Member
+
+6) `TL`
+✅ Model for Register Batch
+✅ View for Register Batch
+✅ Controller for Register Batch
+
+
