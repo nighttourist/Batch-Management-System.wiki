@@ -19,9 +19,9 @@
 
 
 2) `SM`:
-
+✅ API getAllValidateBatch,getAValidateBatch
 ✅ Unit test  done
-✅  Documentation done
+✅ Documentation done
 
 
 3) `AS`:
