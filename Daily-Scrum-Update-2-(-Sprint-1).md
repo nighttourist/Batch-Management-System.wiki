@@ -29,10 +29,10 @@
 4) `RH`:
 ✅API test done✅ Unit test  done✅  Documentation done
 
-5) `NR`
+5) `NR`:
 
-✅ View for Edit Member
-✅Controller for Edit Member
+ ✅ View for Edit Member
+ ✅Controller for Edit Member
 
 
 6) `TL`
