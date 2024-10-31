@@ -10,7 +10,7 @@
 
 * **Frontend: SPA(React)**
 
-* **Backend: MVC(Node.js)**
+* **Backend: MVT(Node.js)**
 
 * **Next meeting agenda given by Labib**
 
