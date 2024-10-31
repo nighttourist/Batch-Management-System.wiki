@@ -23,7 +23,10 @@
 4) `RH`:
 ✅ All task complete for backend.
 
-5) `NR`
+5) `NR`:
+✅API test done
+✅ Unit test  done
+✅  Documentation done
 ✅ All task complete for backend.
 
 6) `TL`
