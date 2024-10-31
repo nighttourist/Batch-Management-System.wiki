@@ -29,8 +29,9 @@
 
 5) `NR`
 ✅ Model for Member
-✅ View for Edit Member
-✅Controller for Edit Member
+✅ Setup Environment
+
+
 
 6) `TL`
 ✅ Model for Register Batch
