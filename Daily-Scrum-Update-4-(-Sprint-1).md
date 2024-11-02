@@ -13,7 +13,7 @@
 |-------------|-------------------------------------------------------------|--------------------------------------------------------|
 | **SA**      | ✅ Frontend tasks complete                               | Checking if the data is stored correctly and Push in their personal branch. |                      
 | **SM**      | ✅ Frontend tasks complete                               | Checking if the data is stored correctly and Push in their personal branch. |                      
-| **AS**      | ✅ Frontend tasks complete                               | Checking if the data is stored correctly and Push in their personal branch.  |                   
-| **RH**      | ✅ Frontend tasks complete                               | Checking if the data is stored correctly and Push in their personal branch.  |                     
-| **NR**      | ✅ Frontend tasks complete                               | Checking if the data is stored correctly and Push in their personal branch.  |
-| **TL**      | ✅ Frontend tasks complete                              | Checking if the data is stored correctly and Push in their personal branch.      |
+| **AS**      | ✅ Frontend tasks complete                               | Checking if the data is stored correctly and Push in their personal branch. |                   
+| **RH**      | ✅ Frontend tasks complete                               | Checking if the data is stored correctly and Push in their personal branch. |                     
+| **NR**      | ✅ Frontend tasks complete                               | Checking if the data is stored correctly and Push in their personal branch. |
+| **TL**      | ✅ Frontend tasks complete                              | Checking if the data is stored correctly and Push in their personal branch.    |
