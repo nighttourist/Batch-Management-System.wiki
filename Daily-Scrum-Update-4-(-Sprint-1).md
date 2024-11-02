@@ -2,7 +2,7 @@
 `2 Nov-2024` `8.00 pm` `Google Meet`
 
 ## Editor 
-'Md Rakibul Haque`
+`Md Rakibul Haque`
 
 ## Frequency and Meeting Length:
 
