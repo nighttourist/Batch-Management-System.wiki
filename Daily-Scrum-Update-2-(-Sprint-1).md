@@ -35,5 +35,5 @@
 
 
 6) `TL`
-✅API test done✅ Unit test  done✅  Documentation done
+✅API test done✅  Documentation done
 
