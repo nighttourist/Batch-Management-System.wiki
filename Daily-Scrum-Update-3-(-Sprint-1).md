@@ -16,4 +16,4 @@
 | **AS**      | ✅ All backend tasks complete                               | Make UI design for batch info update by batch id                  | Faced problems when working with unit testing.  |
 | **RH**      | ✅ All backend tasks complete                               | Make UI design for Add semester                        | Faced problems linking the backend with the frontend. |
 | **NR**      | ✅ API tests done <br> ✅ Unit tests done <br> ✅ Documentation done <br> ✅ All backend tasks complete | Make UI design for Edit User Profile Information      | Connection between front and backend apis                                  |
-| **TL**      | ✅ All backend tasks complete                               | Make UI design Register A New Batch By CR             | None reported                                   |
+| **TL**      | ✅ Unit tests done <br> ✅ All backend tasks complete       | Make UI design Register A New Batch By CR             | Toggle start and stop , Unit testing                                  |
