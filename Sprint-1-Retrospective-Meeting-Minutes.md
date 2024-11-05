@@ -29,12 +29,12 @@ Date/Time/Meeting Platform
 
 ## What we have learnt ?
 
-- Git & GitHub how to work and git commit like ``` git add -A, git commit -m"message" git checkout, branch management```
-- GitHub Repository maintain ``` create repository, push , pull, fork```
-- Documentation Tools ```jsDoc`` how to use jsDoc and appropriate commenting to make documentation.
-- CI/CD Tools ```Jenkins, github action``` basic of continues integration , continues deployment and how to work this and maintain this.
-- Unit Testing ```Jest, Jasmine``` how to work Jest, and take ```mock``` data for unit testing , writing test case and test function.
-- Api Testing ```Postman``` how make api and test using postman also make api documentation.
-- Architecture Design Pattern ```MVT, MVC, SPA``` how to make an enterprise level application using MVT and SPA (for frontend)
-- Codding Standard For team work how to maintain our codding standard and use ```Git hub wiki```
-- Overleaf  how to use overleaf to make report , latex command writing.
+- **Git & GitHub** how to work and git commit like ``` git add -A, git commit -m"message" git checkout, branch management```
+- **GitHub Repository** maintain ``` create repository, push , pull, fork```
+- **Documentation Tools** ```jsDoc`` how to use jsDoc and appropriate commenting to make documentation.
+- **CI/CD Tools** ```Jenkins, github action``` basic of continues integration , continues deployment and how to work this and maintain this.
+- **Unit Testing** ```Jest, Jasmine``` how to work Jest, and take ```mock``` data for unit testing , writing test case and test function.
+- **Api Testing** ```Postman``` how make api and test using postman also make api documentation.
+- **Architecture Design Pattern** ```MVT, MVC, SPA``` how to make an enterprise level application using MVT and SPA (for frontend)
+- **Codding Standard** For team work how to maintain our codding standard and use ```Git hub wiki```
+- **Overleaf**  how to use overleaf to make report , latex command writing.
