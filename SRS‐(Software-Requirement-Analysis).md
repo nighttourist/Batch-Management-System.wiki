@@ -461,7 +461,7 @@ If the database operation fails (e.g., due to connectivity issues or internal er
 Any unexpected errors during the process are caught, and the user receives a generic error message (e.g., “An error occurred. Please try again later"). The error is logged for debugging purposes.
 
 
-### 3.1.9 Add Course Resources to Department Notice Board
+### 3.1.9 Add Course Resources 
 
 **As a** Class Representative (CR),  
 **I want** to create and post general course resources,  
