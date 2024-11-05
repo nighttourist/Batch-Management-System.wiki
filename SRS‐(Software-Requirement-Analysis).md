@@ -459,41 +459,53 @@ If the student enters an invalid course code or no matching course is found, the
 If the database operation fails (e.g., due to connectivity issues or internal errors), the system logs the error for further investigation. The user receives a failure message (e.g., “Failed to load course details. Please try again later"). No course details are displayed.
 - **Unexpected Errors :**
 Any unexpected errors during the process are caught, and the user receives a generic error message (e.g., “An error occurred. Please try again later"). The error is logged for debugging purposes.
-###  3.1.9 Maintain Department Notice Board
 
 
-As a Class Representative (CR),I want to create, update, or delete department notices,
-So that important academic information and announcements are effectively communicated to students and faculty members.
+### 3.1.10 Add Career Information 
 
-### Successful Attempt:
+**As a** Class Representative (CR),  
+**I want** to create and post general career information,  
+**So that** students and alumni are informed about relevant career opportunities and professional development options.
 
-* The system verifies that the user is authorized (CR) using role-based access control .
+#### Successful Attempt:
+- The system verifies user authorization (CR) using role-based access control.
+  
+- The system validates required inputs for posting career information:
+  - Information Title
+  - Information Description
+  - Date of Posting
+  - Expiry Date
+  - Audience Type (Ex-Students, Running Students)
+  - Information Type set to "Career"
 
-* The system validates the required inputs (Notice Title, Notice Description, Date, Expiry Date, Audience Type - Students).
+- The career information is categorized under "Career Information" and targeted to specified audience types.
 
-* The notice details (Notice Title, Notice Description, Date, Expiry Date, Audience Type) are stored in the Notices table.
+- Details are stored in the Career Information section of the system.
 
-* The system notifies the relevant faculty and students about the newly added notice via email or an in-app notification.
+- Relevant users (Running Students, Ex-Students) are notified via email or in-app notification.
 
-* The notice is displayed on the department notice board, accessible through the system interface, and visible to the intended audience (students).
+- The information is displayed on the department notice board under the "Career Information" section.
 
-* A confirmation response is sent back to the user (Notice posted successfully).
+- A confirmation response is sent (e.g., "Career information posted successfully").
 
-### Final Outcome:
+#### Final Outcome:
+- Career information is visible to intended users (Running Students and Ex-Students) in the "Career Information" section.
 
-* The notice is posted and visible to all intended users (students).
+- Users receive updates on career opportunities and resources, supporting their professional growth.
 
-* Relevant users receive timely updates and announcements, ensuring clear communication within the department.
+#### Unsuccessful Attempt:
+- **Authorization Failure**: If the user is unauthorized, return an error ("You are not authorized to post career information").
 
-### Unsuccessful Attempt:
+- **Validation Failure**: If required fields are missing or invalid, return an error ("All career information details are required").
 
-* If the user is not authorized (not a CR), the system returns an error response (You are not authorized to manage department notices).
+- **Incorrect Information Type**: If the Information Type is not "Career," return an error ("Information type must be set to Career").
 
-* If required fields (Notice Title, Notice Description, Date, Expiry Date, Audience Type) are missing or invalid, the system returns a validation error message (All notice details are required).
+- **Database Failure**: Log errors for database failures and return a message ("Failed to post career information. Please try again later").
 
-* If the database operation fails (due to connectivity issues or internal errors), the system logs the error for further investigation. The user receives a failure message (Failed to post the notice. Please try again later). No notice is created or updated.
+- **Unexpected Errors**: Catch unexpected errors and return a generic error message ("An error occurred. Please try again later").
 
-* Any unexpected errors during the process are caught, and the user receives a generic error message (An error occurred. Please try again later). The error is logged for debugging purposes.
+
+
 
 ###  3.1.10 Send Notices for Batch Updates
 As a Class Representative (CR) or Admin,
