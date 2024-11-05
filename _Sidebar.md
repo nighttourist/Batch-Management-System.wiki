@@ -19,5 +19,6 @@
 
 ## Sprint 2 Planning
 
-[![Sprint 2 Planning](https://github.com/user-attachments/assets/06de86a1-8ae6-4fe6-a653-1cbf7bee74b1)](https://github.com/nighttourist/Batch-Management-System/blob/main/Resources/Spring-2%20Planning.pdf)
+[![Sprint 2 Planning](https://github.com/user-attachments/assets/06de86a1-8ae6-4fe6-a653-1cbf7bee74b1)](https://github.com/user-attachments/files/17636477/Sprint-2_Planning.pdf)
+
 
