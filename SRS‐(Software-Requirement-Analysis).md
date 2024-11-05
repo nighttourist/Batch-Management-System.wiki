@@ -461,49 +461,45 @@ If the database operation fails (e.g., due to connectivity issues or internal er
 Any unexpected errors during the process are caught, and the user receives a generic error message (e.g., “An error occurred. Please try again later"). The error is logged for debugging purposes.
 
 
-### 3.1.10 Add Career Information 
+### 3.1.11 Add Course Resources to Department Notice Board
 
 **As a** Class Representative (CR),  
-**I want** to create and post general career information,  
-**So that** students and alumni are informed about relevant career opportunities and professional development options.
+**I want** to create and post general course resources,  
+**So that** students can access important materials and references related to their courses.
 
 #### Successful Attempt:
 - The system verifies user authorization (CR) using role-based access control.
   
-- The system validates required inputs for posting career information:
-  - Information Title
-  - Information Description
-  - Date of Posting
-  - Expiry Date
-  - Audience Type (Ex-Students, Running Students)
-  - Information Type set to "Career"
+- The system validates required inputs for posting course resources:
+  - Resource Title
+  - Resource Description
+  - File Upload (for uploading relevant materials)
 
-- The career information is categorized under "Career Information" and targeted to specified audience types.
+- The course resources are categorized under "Course Resources" and targeted to specified audience types.
 
-- Details are stored in the Career Information section of the system.
+- Details are stored in the Course Resources section of the system.
 
 - Relevant users (Running Students, Ex-Students) are notified via email or in-app notification.
 
-- The information is displayed on the department notice board under the "Career Information" section.
+- The resources are displayed on the department notice board under the "Course Resources" section.
 
-- A confirmation response is sent (e.g., "Career information posted successfully").
+- A confirmation response is sent (e.g., "Course resource posted successfully").
 
 #### Final Outcome:
-- Career information is visible to intended users (Running Students and Ex-Students) in the "Career Information" section.
+- Course resources are visible to intended users (Running Students and Ex-Students) in the "Course Resources" section.
 
-- Users receive updates on career opportunities and resources, supporting their professional growth.
+- Users receive updates on available materials, supporting their learning and academic success.
 
 #### Unsuccessful Attempt:
-- **Authorization Failure**: If the user is unauthorized, return an error ("You are not authorized to post career information").
+- **Authorization Failure**: If the user is unauthorized, return an error ("You are not authorized to post course resources").
 
-- **Validation Failure**: If required fields are missing or invalid, return an error ("All career information details are required").
+- **Validation Failure**: If required fields are missing or invalid, return an error ("All course resource details are required").
 
-- **Incorrect Information Type**: If the Information Type is not "Career," return an error ("Information type must be set to Career").
+- **Incorrect Resource Type**: If the Resource Type is not recognized, return an error ("Invalid resource type specified").
 
-- **Database Failure**: Log errors for database failures and return a message ("Failed to post career information. Please try again later").
+- **Database Failure**: Log errors for database failures and return a message ("Failed to post course resources. Please try again later").
 
 - **Unexpected Errors**: Catch unexpected errors and return a generic error message ("An error occurred. Please try again later").
-
 
 
 
