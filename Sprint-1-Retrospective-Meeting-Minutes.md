@@ -38,4 +38,4 @@ Date/Time/Meeting Platform
 - **Architecture Design Pattern** ```MVT, MVC, SPA``` how to make an enterprise level application using MVT and SPA (for frontend)
 - **Codding Standard** For team work how to maintain our codding standard and use ```Git hub wiki```
 - **Overleaf**  how to use overleaf to make report , latex command writing.
-- **Tools** ```toggle for time management, discord, trello for task management````
+- **Tools** ```toggle for time management, discord, trello for task management```
