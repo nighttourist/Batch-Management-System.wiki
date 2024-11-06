@@ -470,6 +470,7 @@ Any unexpected errors during the process are caught, and the user receives a gen
 #### Successful Attempt:
   
 - The system validates required inputs for posting course resources:
+  - Course Code
   - Resource Title
   - Resource Description
   - File Upload (for uploading relevant materials)
