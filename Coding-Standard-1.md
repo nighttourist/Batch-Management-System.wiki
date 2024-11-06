@@ -6,7 +6,6 @@
 - **Indentation:** Use tab spaces per indentation level. Consistency is crucial.
 - **Semicolons:** Always use semicolons (;) to terminate statements.
 - **File Naming:** Use PascalCase for filenames.
-- **API Path:** use camel case like ```/api/batch/createBatch```
 - **For Testing:** use camel case file name like ```testNmae.test.js```
 - **Line Length:** Keep line length to 80–100 characters. Use line breaks for readability.
 - **Comments:**
