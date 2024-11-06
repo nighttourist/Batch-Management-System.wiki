@@ -3,9 +3,11 @@
 # Node.js Coding Standards and Best Practices
 
 ## 1. General Coding Guidelines
-- **Indentation:** Use 2 spaces per indentation level. Consistency is crucial.
+- **Indentation:** Use tab spaces per indentation level. Consistency is crucial.
 - **Semicolons:** Always use semicolons (;) to terminate statements.
 - **File Naming:** Use PascalCase for filenames.
+- **API Path:** use camel case like ```/api/batch/createBatch```
+- **For Testing:** use camel case file name like ```testNmae.test.js```
 - **Line Length:** Keep line length to 80–100 characters. Use line breaks for readability.
 - **Comments:**
   - Use single-line comments (`//`) for short explanations.
@@ -61,7 +63,7 @@ try {
 - This makes the code more readable and easier to maintain.
 
 ```js
-async function fetchData() {
+const fetchData = async (e)=> {
     try {
         const result = await getDataFromAPI();
         return result;
