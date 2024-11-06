@@ -26,10 +26,10 @@
 - Split code into smaller, reusable modules.
 - Each file should handle a specific task.
 - Separate concerns into different files:
-  - `routes`
-  - `models`
-  - `controllers`
-  - `utilities`.
+  - `Routes`
+  - `Models`
+  - `Controllers`
+  - `Utilities`.
 
 ## 3. Error Handling
 - Always handle asynchronous errors in promises or `async/await` using `try...catch`.
