@@ -468,32 +468,27 @@ Any unexpected errors during the process are caught, and the user receives a gen
 **So that** students can access important materials and references related to their courses.
 
 #### Successful Attempt:
-- The system verifies user authorization (CR) using role-based access control.
   
 - The system validates required inputs for posting course resources:
   - Resource Title
   - Resource Description
   - File Upload (for uploading relevant materials)
 
-- The course resources are categorized under "Course Resources" and targeted to specified audience types.
 
 - Details are stored in the Course Resources section of the system.
 
-- Relevant users (Running Students, Ex-Students) are notified via email or in-app notification.
+- Relevant users are notified via email or in-app notification.
 
 - The resources are displayed on the department notice board under the "Course Resources" section.
 
 - A confirmation response is sent (e.g., "Course resource posted successfully").
 
 #### Final Outcome:
-- Course resources are visible to intended users (Running Students and Ex-Students) in the "Course Resources" section.
+- Course resources are visible to intended users in the "Course Resources" section.
 
 - Users receive updates on available materials, supporting their learning and academic success.
 
 #### Unsuccessful Attempt:
-- **Authorization Failure**: If the user is unauthorized, return an error ("You are not authorized to post course resources").
-
-- **Validation Failure**: If required fields are missing or invalid, return an error ("All course resource details are required").
 
 - **Incorrect Resource Type**: If the Resource Type is not recognized, return an error ("Invalid resource type specified").
 
