@@ -11,9 +11,9 @@
 ## Task Progress
 | Team Member | Completed Tasks             | Next Steps                                  | Hindrances                                      |
 |-------------|-------------------------------------------------------------|--------------------------------------------------------|-------------------------------------------------|
-| **SA**      | ✅ Generate Test Cases       | Write logic to pass test cases       | Test case generation                   |
+| **SA**      | ✅ Generate Test Cases       | Write logic to pass test cases       | Test case generation           |
 | **SM**      | ✅ Generate Test Cases       | Write logic to pass test cases       | Test case generation
-| **AS**      | ✅ Generate Test Cases       | Write logic to pass test cases       | Test case generation  |
-| **RH**      | ✅ Generate Test Cases       | Write logic to pass test cases       | Test case generation |
+| **AS**      | ✅ Generate Test Cases       | Write logic to pass test cases       | Test case generation           |
+| **RH**      | ✅ Generate Test Cases       | Write logic to pass test cases       | Test case generation           |
 | **NR**      | ✅ Generate Test Cases       |Write logic to pass test cases        | Test case generation           |
-| **TL**      |✅ Generate Test Cases        | Write logic to pass test cases       | Test case generation                                |
+| **TL**      |✅ Generate Test Cases        | Write logic to pass test cases       | Test case generation           |
