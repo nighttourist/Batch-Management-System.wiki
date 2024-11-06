@@ -309,15 +309,15 @@ academic year, course, and department, ensuring effective batch management.
 ### 3.1.4 Edit User Profile Information
 
 As a Registered User,  
-I want to update my profile information (such as name, contact details, and password),  
+I want to update my profile information (such as name, email, phone number,home district and photo),  
 so that my account remains accurate and up to date.
 
 #### Successful Attempt:
 - The system verifies that the user is logged in and authorized to make changes to their own profile using the session.
-- The system validates the required inputs (such as name, contact details, email address, and password) for accuracy and format.
+- The system validates the required inputs (such as name, contact details, and email address) for accuracy and format.
 - The updated profile details (name, email, contact number, etc.) are stored in the Users table.
-- A confirmation response is sent back to the user ("Profile updated successfully").
-- The system ensures that email and password fields, if updated, follow security standards (e.g., password strength, and email uniqueness).
+- A confirmation response is returned to the user ("Profile updated successfully").
+- The system ensures that email and password fields if updated, follow security standards (e.g., password strength, and email uniqueness).
 
 #### Final Outcome:
 - The user’s profile is updated, and the changes are reflected immediately in the user’s account.
