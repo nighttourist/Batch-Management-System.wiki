@@ -288,22 +288,22 @@ academic year, course, and department, ensuring effective batch management.
  ### Successful  attempt:
  - The system verifies that the user is authorized (Admin) using role-based access control.
  - The system validates the required inputs (Batch Name, Department, Academic Year, Start Date, End Date).
- - The batch details (Batch Name, Department, Academic Year, Start Date, End Date) are stored in the Batches table.
+ - The batch details (Batch Name, Department, Email,Password) are stored in the Batches table.
  - If creating a new batch, the system checks for duplicate entries (e.g., batch name already exists in the department for the academic year).
  - Upon successful creation, update, or deletion, the batch list is updated, reflecting the change in the system.
  - A confirmation response is sent back to the admin (Batch successfully created/updated/deleted).
 
 ### Final Outcome :
 
-- The batch is successfully created, updated, or deleted in the system.
+- The batch is successfully updated, or deleted in the system.
 - The batch information is visible and can be managed by other relevant system features (e.g., student assignment, course allocation).
 - The admin receives confirmation, ensuring smooth batch management without errors.
 
  ### Unsuccessful Attempt:
-- If the user is not authorized (not an Admin), the system returns an error response (You are not authorized to manage batches).
-- If required fields (Batch Name, Department, Academic Year, Start Date, End Date) are missing or invalid, the system returns a validation error message (All batch details are required).
+- If the user is not authorized (not an Cr), the system returns an error response (You are not authorized to manage batches).
+- If required fields (Batch Name, Department, Academic Year, Email, Password) are missing or invalid, the system returns a validation error message (All batch details are required).
 - If the batch name already exists for the department and academic year, the system returns a validation error (Batch name already exists for this department and academic year).
-- If the database operation fails (due to connectivity issues or internal errors), the system logs the error for further investigation. The user receives a failure message (Failed to manage the batch. Please try again later). No batch is created, updated, or deleted.
+- If the database operation fails (due to connectivity issues or internal errors), the system logs the error for further investigation. The user receives a failure message (Failed to manage the batch. Please try again later). No batch is updated, or deleted.
 - Any unexpected errors during the process are caught, and the user receives a generic error message (An error occurred. Please try again later). The error is logged for debugging purposes.
 
 ### 3.1.4 Edit User Profile Information
