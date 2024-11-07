@@ -317,25 +317,24 @@ so that my account remains accurate and up to date.
 - The system validates the required inputs (such as name, contact details, and email address) for accuracy and format.
 - The updated profile details (name, email, contact number, etc.) are stored in the Users table.
 - A confirmation response is returned to the user ("Profile updated successfully").
-- The system ensures that email and password fields if updated, follow security standards (e.g., password strength, and email uniqueness).
+
 
 #### Final Outcome:
 - The user’s profile is updated, and the changes are reflected immediately in the user’s account.
-- Any critical information changes (email or password) trigger notifications to the user for security purposes ("Your email was updated").
+- Any critical information changes trigger notifications to the user for security purposes ("Your email was updated").
 - The system maintains the integrity and accuracy of user data, and the updated information is available in future interactions (such as logging in or receiving notifications).
 
 #### Unsuccessful Attempt:
 - **If the user is not authenticated (not logged in):**  
   The system prompts the user to log in ("Please log in to edit your profile").
 
-- **If required fields (name, email, password) are missing or invalid:**  
-  The system returns a validation error message ("Name, email, and password are required").
+- **If required field are missing or invalid:**  
+  The system returns a validation error message.
 
 - **The system ensures the email is unique and not already associated with another account.**
 
 - **The system validates the new password strength if the password is updated:**  
-  "Password must contain at least 8 characters, one uppercase letter, and one number."
-
+ 
 - **If the database operation (updating the profile) fails due to connectivity or internal error:**  
   - The system logs the error for further investigation.
   - The user receives a failure message ("Failed to update profile. Please try again later").
