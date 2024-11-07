@@ -499,16 +499,18 @@ Any unexpected errors during the process are caught, and the user receives a gen
 
 
 ###  3.1.10 Send Notices for Batch Updates
+
 As a Class Representative (CR) or Admin,
 I want to send notices about batch updates, such as exams, class leaves, and other important information
 so that the relevant batch members are informed about these updates promptly.
  ### Successful  attempt:
+
 - The system verifies that the user is authorized (CR/Admin) using role-based access control (RBAC).
-- The system validates the required inputs (title, content, batch identifier).
-- The notice details (title, content, batch identifier, created_by, timestamp) are stored in the Notices table.
+- The system validates the required inputs ( id, title, description, author).
+- The notice details (id, title, description, author) are stored in the Notices table.
 - The system maps the batch identifier to the batch members using the relevant foreign key
 - A confirmation response is returned to the user (e.g., "Notice sent successfully").
-- The notice is visible for relevant batch members in the notice board or batch-specific section.
+- All notices are visible for relevant batch members in the notice board or batch-specific section.
 
 ### Final Outcome :
 
