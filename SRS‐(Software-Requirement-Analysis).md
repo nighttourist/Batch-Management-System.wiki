@@ -472,12 +472,10 @@ Any unexpected errors during the process are caught, and the user receives a gen
   - Course Code
   - Resource Title
   - Resource Description
-  - File Upload (for uploading relevant materials)
+  - File Upload 
 
 
 - Details are stored in the Course Resources section of the system.
-
-- Relevant users are notified via email or in-app notification.
 
 - The resources are displayed on the department notice board under the "Course Resources" section.
 
