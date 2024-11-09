@@ -493,7 +493,7 @@ Any unexpected errors during the process are caught, and the user receives a gen
 - **Database Failure**: Log errors for database failures and return a message ("Failed to post course resources. Please try again later").
 
 - **Unexpected Errors**: Catch unexpected errors and return a generic error message ("An error occurred. Please try again later").
--- **Duplicate Resource Error: if a file with the same name  has already been posted and returns message ("Already Post this Resource") .
+- **Duplicate Resource Error**: if a file with the same name  has already been posted and returns message ("Already Post this Resource") .
 
 
 
