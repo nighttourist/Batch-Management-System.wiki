@@ -12,8 +12,8 @@
 | Team Member | Completed Tasks             | Next Steps                                  | Hindrances                                      |
 |-------------|-------------------------------------------------------------|--------------------------------------------------------|-------------------------------------------------|
 | **SA**      | ✅ Test case testing ✅ API testing ✅Logic worked correctly for the test cases       | Frontend , CI       | Testing and log        |
-| **SM**      | ✅ Black box testing ✅ API testing ✅ Frontend ✅ CI          |Revise     | Testing,Logic writing  
-| **AS**      | ✅ Black box testing ✅ API testing       | Frontend , CI       | Testing          |
-| **RH**      | ✅ Black box testing ✅ API testing       | Frontend , CI       | Testing          |
-| **NR**      | ✅ Black box testing ✅ API testing       |Frontend , CI        | Testing           |
-| **TL**      | ✅ Black box testing ✅ API testing       | Frontend , CI      | Testing          |
+| **SM**      | ✅ TDD done ✅ API testing ✅ Frontend ✅ CI          |Revise     | Testing,Logic writing  
+| **AS**      | ✅ TDD done ✅ API testing       | Frontend , CI       | Testing          |
+| **RH**      | ✅ TDD done ✅ API testing       | Frontend , CI       | Testing          |
+| **NR**      | ✅ TDD done ✅ API testing       |Frontend , CI        | Testing           |
+| **TL**      | ✅ TDD done ✅ API testing       | Frontend , CI      | Testing          |
