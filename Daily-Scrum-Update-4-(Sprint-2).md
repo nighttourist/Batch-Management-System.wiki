@@ -1,4 +1,4 @@
-##Date Time and Platform
+## Date Time and Platform
 
 `07 Nov-2024` `8.00 pm` `Google Meet`
 
