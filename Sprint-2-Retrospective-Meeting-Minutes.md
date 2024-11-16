@@ -8,7 +8,7 @@
 #
 Date/Time/Meeting Platform
 
-`10 November 2024` `10.00 pm` `CSE-201 No Room`
+`11 November 2024` `10.00 pm` `CSE-201 No Room`
 
 ## Attendees
 `AS` `SM` `NR` `AS` `TL` `RH`
