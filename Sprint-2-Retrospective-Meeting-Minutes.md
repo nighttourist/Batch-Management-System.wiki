@@ -2,16 +2,16 @@
 
 ## Author 
 
-`Samia Alam`
+`Sakul Mia`
 #
 Date/Time/Meeting Platform
 
-`2 November 2024` `10.00 pm` `CSE-201 No Room`
+`10 November 2024` `10.00 pm` `CSE-201 No Room`
 
 ## Attendees
 `AS` `SM` `NR` `AS` `TL` `RH`
 
-## Meeting Chair and Note Taker: `Samia Alam`
+## Meeting Chair and Note Taker: `Sakul Mia`
 
 ## Evaluation
 
