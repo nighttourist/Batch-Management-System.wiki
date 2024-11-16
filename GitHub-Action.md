@@ -27,57 +27,34 @@ The CI/CD pipeline is defined in `.github/workflows/ci-cd.yml` within your repos
 Create a file at `.github/workflows/ci-cd.yml` in your repository.
 
 ```yaml
-name: CI/CD Pipeline
-
 on:
   push:
     branches:
-      - main  # Trigger on push to main branch
-  pull_request:
-    branches:
-      - main  # Trigger on PR to main branch
+      - main
+name: 🚀 Deploy website on push
 
 jobs:
-  build:
+  web-deploy:
+    name: 🎉 Deploy
     runs-on: ubuntu-latest
-
     steps:
-    # Checkout repository
-    - name: Checkout repository
-      uses: actions/checkout@v3
+      - name: 🚚 Get latest code
+        uses: actions/checkout@v3
 
-    # Set up Node.js environment for the backend and frontend
-    - name: Set up Node.js
-      uses: actions/setup-node@v3
-      with:
-        node-version: '16'  # Specify the Node.js version
+      - name: Use Node.js 16
+        uses: actions/setup-node@v2
+        with:
+          node-version: '16'
 
-    # Install dependencies and run tests for backend (Node.js)
-    - name: Install backend dependencies
-      run: |
-        cd backend
-        npm install
-        npm test  # Run backend tests
+      - name: 🔨 Build Project
+        run: |
+          npm install
+          npm run build
 
-    # Install dependencies and run tests for frontend (React)
-    - name: Install frontend dependencies
-      run: |
-        cd frontend
-        npm install
-        npm test  # Run frontend tests
-
-    # Build frontend (React app)
-    - name: Build frontend (React)
-      run: |
-        cd frontend
-        npm run build
-
-    # Deploy to production (optional, depends on your deployment setup)
-    - name: Deploy backend and frontend
-      run: |
-        # Example: Deployment to AWS, Heroku, or any other platform
-        # Replace this with actual deployment commands
-        echo "Deploying the application"
-        # Example for Docker (optional)
-        # docker build -t my-app .
-        # docker push my-app
+      - name: 📂 Sync files
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.4
+        with:
+          server: ${{ secrets.GIT_CPANEL_REACT_SERVER }}
+          username: ${{ secrets.GIT_CPANEL_REACT_USER }}
+          password: ${{ secrets.GIT_CPANEL_REACT_PWD }}
+          local-dir: ./build/
