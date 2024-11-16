@@ -1,3 +1,7 @@
+# Author 
+
+`Sakul Mia`
+
 # CI/CD Pipeline for React + Node.js Application with GitHub Actions
 
 This document provides an overview of how to set up Continuous Integration and Continuous Deployment (CI/CD) using GitHub Actions for a React (frontend) and Node.js (backend) application. 
