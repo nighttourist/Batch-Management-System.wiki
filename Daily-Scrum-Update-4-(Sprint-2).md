@@ -3,7 +3,7 @@
 `07 Nov-2024` `8.00 pm` `Google Meet`
 
 ## Editor
-`Samia Alam`
+`Toufik Hasan Labib`
 
 ## Frequency and Meeting Length:
 
